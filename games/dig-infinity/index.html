@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>DIG INFINITY: Deep Frontier</title>
+<link rel="stylesheet" href="./game.css"></head>
+<body><main class="wrap">
+<header class="header"><div class="logo"><div class="logoMark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6 9 23 25M9 5C16 1 25 7 28 14L21 12 16 7 10 8Z" stroke="#90f1df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="m7 24 6 3M5 18l3 2" stroke="#d4e5e9" stroke-width="2" stroke-linecap="round"/></svg></div><div><div class="title">DIG <span>INFINITY</span></div><div class="kicker">DEEP FRONTIER · SEASON ZERO</div></div></div><div class="gameHeaderActions"><div class="tag">● EXPEDITION 01</div><button id="missionMenu" class="mission-menu" aria-label="Game menu and how to play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> MENU</button></div></header>
+<section class="metrics" id="idleMetrics" aria-label="Mining statistics" hidden><div class="metric"><small>DEPTH</small><strong id="depth">0 <i>m</i></strong></div><div class="metric"><small>CREDITS</small><strong id="money">0</strong></div><div class="metric"><small>AUTO / SEC</small><strong id="auto">0 <i>m</i></strong></div></section>
+<nav class="modebar" aria-label="Game mode"><button class="modebtn" id="modeDrive" aria-pressed="true">▰ ROVER EXPEDITION <small>Active</small></button><button class="modebtn" id="modeIdle" aria-pressed="false">⚡ IDLE MINE</button><button class="modebtn" id="modeMarket" aria-pressed="false">◆ MARKET</button></nav>
+<section id="drivePanel" aria-label="Rover expedition">
+ <div class="driveMetrics" role="group" aria-label="Rover instruments">
+  <div class="driveMetric fuelInstrument"><span class="instrumentLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4h10v16M3 20h12M6 7h6v5H6zM14 9h2l3 3v5a2 2 0 0 0 4 0v-5l-4-4M19 8v4h4"/></svg>Fuel</span><b id="fuelText">80/80</b><div class="dmeter" aria-hidden="true"><i id="fuelBar"></i></div><span id="fuelWarning" class="instrumentAnnouncement" role="status" aria-live="polite"></span></div>
+  <div class="driveMetric cargoInstrument"><span class="instrumentLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M7.5 5l9 4"/></svg>Cargo</span><b id="cargoText">0/6</b><div class="dmeter" aria-hidden="true"><i id="cargoBar"></i></div></div>
+  <div class="driveMetric depthInstrument"><span class="instrumentLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14M5 9h5m4 0h5M5 14h5m4 0h5M12 5v15m-4-4 4 4 4-4"/></svg>Depth</span><b id="driveDepth">0 m</b><div class="dmeter" aria-hidden="true"><i id="depthTrack"></i></div></div>
+  <div class="driveMetric bankInstrument"><span class="instrumentLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8.5a4 4 0 1 0 0 7M7.5 11h6m-6 2h5"/></svg>Credits</span><b id="driveBank">0</b><small id="driveIdleRate">Idle +0 C/s</small></div>
+ </div>
+ <div class="driveStage"><canvas id="roverCanvas" aria-label="Drive the mining rover through a mine of excavatable rock and ores"></canvas>
+  <div class="driveHUD"><div class="tile"><span class="label" id="driveLayer">SURFACE</span><b id="driveStatus">BASE CAMP</b></div><div class="driveHUDRight"><div id="driveReturn">DOCKED · FULL FUEL</div><div id="hullText" class="hullMini">HULL · 100/100 HP</div><button id="openWorkshopQuick">▣ WORKSHOP</button></div></div>
+  <div id="steeringFeedback" class="steeringFeedback" hidden aria-hidden="true"><span id="steeringKnob"></span></div><div class="driveBottom"><span id="cargoValue">CARGO VALUE · 0 C</span><span id="driveLocation">GRID 0 / 0</span></div>
+ </div>
+ <div class="driveBanner" id="driveBanner" role="status" aria-live="polite"><span class="lamp"></span><span id="driveEvent">Steer down to drill. Find ore and return to the station before fuel runs out.</span></div>
+ <div class="driveControls">
+  <div class="driveOptions"><button id="routeBtn" aria-pressed="true">SHOW ROUTE: ON</button><button id="autoReturnBtn" disabled>AUTO RETURN · LOCKED</button><button id="towBtn" disabled>EMERGENCY TOW</button></div>
+
+ </div>
+
+</section>
+<section id="marketPanel" hidden aria-label="Ore warehouse and market">
+ <div class="marketTop"><div class="metric"><small>YOUR CREDITS</small><strong id="marketBank">0</strong></div><div class="metric"><small>STORED ORE</small><strong id="storedTotal">0</strong></div><div class="metric"><small>MARKET VALUE</small><strong id="storedValue">0 C</strong></div></div>
+ <div class="marketGuide"><div><b>ORE EXCHANGE · LIVE SIMULATION</b><p>Sell when demand is high and supply is scarce. Stored ore stays in your warehouse until you sell it.</p></div><span id="marketTimer">NEXT 20s</span></div>
+
+ <div class="marketNotice" id="marketNotice" role="status">Trading is open at base camp. Select the quantity, then Sell.</div>
+ <div class="marketGrid" id="marketGrid"></div>
+</section>
+<div class="grid" id="idlePanel" hidden><section class="main">
+<div class="stage"><canvas id="mine" width="1000" height="625" aria-label="Animated underground mine"></canvas><div class="scan"></div><div class="sceneHud"><div class="tile"><span class="label" id="sector">SECTOR 01 / 06</span><b id="zone">THE SURFACE</b></div><div class="hudActions"><div class="status" id="stageStatus">● MANUAL MINING</div><button id="prestigeQuick" hidden>↻ REBIRTH READY</button></div></div><button id="loot" class="loot" hidden><b>◆ CRYSTAL SURGE!</b><small id="lootReward">Tap to collect bonus credits</small><div class="lootTimer"><span id="lootTimer"></span></div></button><button id="breach" hidden><span class="breachTop"><b>⚡ RIFT BREACH</b><span id="breachTime">8.0s</span></span><span id="breachPrompt">Strike when the needle reaches the striped zone.</span><span class="breachTrack"><span class="target"></span><span class="needle" id="breachNeedle"></span></span><span class="strike">STRIKE!</span><small id="breachReward"></small></button><div class="stagefoot"><span class="read" id="sceneDepth">DEPTH 000000 M</span><span id="sceneHint">HOLD OR TAP TO DIG</span></div></div>
+<div class="banner" id="banner" role="status" aria-live="polite"><span class="pip"></span><span id="event">Hold DIG to build power. Watch for crystal deposits and unstable rifts!</span></div>
+<div class="controls"><div class="gauges"><div><div class="ghead">POWER COMBO <b id="combo">×1.0</b></div><div class="gbar"><span id="comboBar"></span></div></div><div><div class="ghead">TOOL HEAT <b id="heat">0%</b></div><div class="gbar"><span id="heatBar"></span></div></div></div><button class="dig" id="dig">⛏ HOLD TO DIG</button><div class="controlhint">Hold to build power · release to cool · Space to dig · V to collect or strike</div></div>
+</section>
+<aside class="side"><section class="card shop"><div class="cardHead"><div><h2>Upgrade station</h2><small>BUILD YOUR MINING EMPIRE</small></div><span class="badge">GEAR</span></div><div class="upgrades" id="upgrades"></div></section>
+<section class="card"><div class="cardHead"><div><h2>Journey below</h2><small>DISCOVER SIX WORLDS</small></div><span class="badge" id="worldLevel">01 / 06</span></div><div class="worldname" id="next">Next: Crystal Caverns</div><div class="worldBar"><span id="bar"></span></div><div class="worldmeta"><span id="progress">0 / 100 m</span><span id="remaining">100 m left</span></div><div id="milestones" class="milestones"></div></section>
+<section class="record-holder"><details class="card record-card"><summary>Expedition record <span id="recordSummary"></span></summary><div class="recordline"><span>DEEPEST POINT</span><b id="best">0 m</b></div><div class="recordline"><span>SURGES COLLECTED</span><b id="surges">0</b></div><div class="recordline"><span>RIFTS BROKEN</span><b id="riftCount">0</b></div><div class="recordline"><span>REBIRTHS</span><b id="rebirths">0</b></div></details><button id="prestige" class="rebirth" disabled>REBIRTH · UNLOCK AT 10,000 m</button></section>
+</aside></div>
+<footer class="footer"><span>DEEP FRONTIER · v0.7.3</span><span>Progress autosaves in this browser.</span></footer>
+</main>
+<div id="rebirthModal" hidden role="dialog" aria-modal="true" aria-labelledby="rebirthTitle">
+ <div class="rebirth-dialog">
+  <span class="eyebrow">NEW EXPEDITION</span><h2 id="rebirthTitle">Ready to rebirth?</h2>
+  <p>Start again at the surface and make every future credit more valuable.</p>
+  <div class="rewardbox"><small>PERMANENT CREDIT MULTIPLIER</small><b id="rebirthReward">×1.0 → ×1.5</b></div>
+  <ul><li id="resetInfo">Resets your current depth, credits and equipment.</li><li>Keeps idle records, rebirth count and all rover equipment and tunnels.</li></ul>
+  <div class="modalActions"><button id="cancelRebirth">Keep mining</button><button id="confirmRebirth">REBIRTH +50%</button></div>
+ </div>
+</div>
+<div id="towModal" class="driveModal" hidden role="dialog" aria-modal="true" aria-labelledby="towTitle"><div class="rebirth-dialog"><span class="eyebrow">BASE CAMP RESCUE</span><h2 id="towTitle">Emergency tow?</h2><p>Your rover will return to base without free fuel. Ore still in your cargo will be lost, but stored ore, banked credits, equipment and tunnels stay intact.</p><div class="rewardbox"><small>UNSOLD CARGO</small><b id="towLoss">0 C</b></div><div class="modalActions" style="margin-top:16px"><button id="towCancel">Keep exploring</button><button id="towConfirm">TOW TO BASE</button></div></div></div>
+
+<div id="shopModal" class="shopBackdrop" hidden role="dialog" aria-modal="true" aria-labelledby="shopTitle">
+ <section class="shopDialog">
+  <header class="shopTop"><div><small>BASE CAMP · OUTFITTING BAY</small><h2 id="shopTitle">Rover workshop</h2></div><div class="shopWallet"><span>YOUR CREDITS</span><b id="shopWallet">0 C</b></div><button id="shopClose" aria-label="Close workshop">✕</button></header>
+  <section class="shopServices" aria-label="Fuel and repairs"><div class="fuelStation"><div class="fuelLabel">⛽ Fuel · 1 C / unit<small id="driveFuelLabel">Tank full</small></div><button id="refuel10">BUY 10 FUEL</button><button id="refuelFull">FILL TANK</button></div><div class="hullRow"><div><b>HULL SERVICE · <span id="hullStationText">100 / 100 HP</span></b><small>Repair 5 HP per credit at base.</small></div><button id="repairHull">HULL INTACT</button></div></section>
+  <div class="shopStats">Best expedition: <b id="driveBest">0 m</b> · Trips: <b id="driveTrips">0</b></div>
+  <div class="shopTabs" id="shopTabs" aria-label="Part categories"></div>
+  <div class="shopLayout"><div><div class="shopSub">SELECT A MODEL</div><div class="partList" id="partList"></div></div><section class="partDetail"><div class="partIllustration" id="partArt"></div><div><h3 id="partTitle">Fuel tank</h3><p id="partDesc"></p></div><div class="compareRow"><div class="compareBox"><span class="cLabel">INSTALLED</span><b id="oldStat"></b><small id="oldModel"></small></div><div class="compareBox next"><span class="cLabel">SELECTED</span><b id="newStat"></b><small id="newModel"></small></div></div><p id="partDetailText"></p><div id="navRecallRow" hidden><span>Safety auto-recall</span><button id="navRecallToggle">ON</button></div></section></div>
+  <footer class="shopFooter"><div class="shopHint" id="shopHint">Install a new model to improve your rover.</div><button id="installPart">INSTALL</button></footer>
+ </section>
+</div>
+
+<div id="missionModal" class="missionModal" hidden role="dialog" aria-modal="true" aria-labelledby="missionTitle">
+ <section class="missionDialog">
+  <header class="missionHero"><span class="missionTag">DEEP FRONTIER</span><div><small>ION GAMES · EXPEDITION 01</small><h2 id="missionTitle">GO DEEPER.</h2><p>Explore the underground, discover valuable ore and build your ultimate mining rover.</p></div></header>
+  <div class="missionBody"><h3>HOW TO PLAY</h3><div class="missionSteps">
+   <div class="missionStep"><span class="stepNo">01</span><b>Drive &amp; drill</b><p class="missionKeyboard">Hold WASD or the arrow keys to move and drill. Press B at base to open the workshop.</p><div class="missionKeys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>B</kbd></div><p class="missionTouch">Touch anywhere on the mine, drag in the direction you want to move, and release to stop.</p></div>
+   <div class="missionStep"><span class="stepNo">02</span><b>Mine &amp; return</b><p>Collect ores and watch your fuel and hull. Return to base before you run out, or risk losing your cargo.</p></div>
+   <div class="missionStep"><span class="stepNo">03</span><b>Trade &amp; upgrade</b><p>Sell stored ore at the market. Upgrade your tank, drill, cargo, motor, hull and autopilot. Your idle mine keeps earning.</p></div>
+  </div><label class="effects-option"><input id="reduce-effects" type="checkbox"> Reduce decorative effects</label></div>
+  <footer class="missionActions"><a id="missionLibrary" href="../../">Ion Games library</a><button type="button" id="missionSkip">Skip intro</button><button type="button" id="missionStart">START EXPEDITION →</button></footer>
+ </section>
+</div>
+
+<script type="module" src="./game.js"></script></body></html>

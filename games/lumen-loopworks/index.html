@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111b35"><meta name="description" content="Bring a floating garden city back to life, one light pulse at a time."><title>Lumen Loopworks · Ion Games</title><link rel="stylesheet" href="./game.css"></head>
+<body>
+ <main class="game-shell">
+  <header class="topbar"><a class="home" href="../../" aria-label="Ion Games library">‹ <span>ION GAMES</span></a><span class="game-mark"><i></i> LUMEN <b>LOOPWORKS</b></span><button id="pause" class="icon" aria-label="Pause game">Ⅱ</button></header>
+  <div class="game-layout">
+   <section class="world" aria-label="Floating garden city">
+    <div class="world-heading"><div><p class="eyebrow">DISTRICT <span id="district">01</span> / 10</p><h1 id="level-name">First bloom</h1></div><div class="progress-score"><span id="scores">0 / 30 ✦</span><label for="level-select" class="sr">Select district</label><select id="level-select"></select></div></div>
+    <div class="board-stage"><div class="city-glow"></div><div id="board" aria-label="Optical conductor grid" role="group"></div><div id="win" class="win" hidden><div class="win-orb">✦</div><h2 id="win-title">Garden restored!</h2><p id="win-score"></p><button id="next" class="primary">Next district →</button><button id="replay" class="secondary">Try again</button></div></div>
+    <div class="world-footer"><span id="light-progress">0 / 1 gardens lit</span><span id="moves">0 moves</span><span id="preview-label">Ready to route</span></div>
+   </section>
+   <aside class="control" aria-label="Optical workshop">
+    <div class="instruction"><span class="eyebrow">YOUR MISSION</span><h2>Bring the city to life</h2><p id="level-description"></p></div>
+    <div class="tool-section"><div class="section-title"><h2>Conductors</h2><span id="budget"></span></div><div id="inventory" class="inventory" role="group" aria-label="Available conductors"></div><p class="hint" id="tool-help">Choose a conductor, then tap a platform.</p></div>
+    <div class="commands"><button id="rotate" class="secondary">↻ Turn</button><button id="remove" class="secondary">− Remove</button><button id="undo" class="secondary">↶ Undo</button><button id="reset" class="secondary">↺ Reset</button></div>
+    <div class="actions"><button id="preview" class="secondary">Preview path</button><button id="dispatch" class="primary"><span class="pulse-icon">✦</span> Send light</button></div>
+    <p class="feedback" id="feedback" role="status" aria-live="polite">Tap a conductor to rotate it.</p>
+    <p class="small-guide">Tap / click to place or turn · Arrow keys to move · Enter to place · R turn · Space send</p><span id="save-status" class="save-status" role="status">Saved on this device</span>
+   </aside>
+  </div>
+ </main>
+ <div id="pause-layer" class="pause-layer" hidden><section role="dialog" aria-modal="true" aria-labelledby="paused-title" class="pause-card"><p class="eyebrow">TAKE YOUR TIME</p><h2 id="paused-title">City paused</h2><p>Your board and progress stay right where you left them.</p><button id="resume" class="primary">Resume</button><label class="effects-option"><input id="reduce-effects" type="checkbox"> Reduce decorative effects</label><a class="secondary" href="../../">Back to Ion Games</a></section></div>
+ <script type="module" src="./game.js"></script>
+</body></html>
