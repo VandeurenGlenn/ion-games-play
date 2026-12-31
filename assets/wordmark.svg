@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 44" fill="none">
-  <path d="M4 2h8l-4 23H0zM20 2h14l5 5-2 13-6 5H17l-5-5 2-13 6-5zm4 6-4 3-1 7 3 2h7l3-3 1-7-2-2zM46 2h7l10 14 2-14h7l-4 23h-7L51 11l-2 14h-7z" fill="#f5f8ee" fill-rule="evenodd"/>
-  <path d="M78 2h22l-1 5H77z" fill="#b6f77a"/>
-  <g stroke="#b6f77a" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="round">
-    <path d="M10 31H1v11h10v-5H7m11 5 4-11h3l4 11m-10-4h9m8 4V31l5 5 5-5v11m8 0V31h10m-10 5h8m-8 6h10m18-11H72v5h10v6H72"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 84" fill="none">
+  <path fill="#f7faec" d="M1 7h15v46H1zM28 7h42l10 10v26L70 53H28L18 43V17zm8 12-5 5v12l5 5h26l5-5V24l-5-5zM88 7h13l39 29V7h14v46h-13l-39-29v29H88z" fill-rule="evenodd"/>
+  <path d="M164 7h20v7h-20z" fill="#d5fa79"/>
+  <g stroke="#d5fa79" stroke-width="3.5" stroke-linecap="square" stroke-linejoin="round">
+     <path d="M15 64H2v17h14v-8h-6m17 8 6-17h4l6 17m-14-6h12m13 6V64l7 8 7-8v17m13 0V64h14m-14 8h12m-12 9h14m26-17h-14v8h14v9h-14"/>
   </g>
 </svg>
