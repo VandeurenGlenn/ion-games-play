@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#183f3b"/><stop offset="1" stop-color="#28564b"/></linearGradient>
+  <linearGradient id="grass" x2=".2" y2="1"><stop stop-color="#9bbb84"/><stop offset="1" stop-color="#56836a"/></linearGradient>
+  <linearGradient id="metal" x2=".2" y2="1"><stop stop-color="#fff1cd"/><stop offset="1" stop-color="#d4b989"/></linearGradient>
+  <filter id="shade" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+  <pattern id="dots" width="36" height="34" patternUnits="userSpaceOnUse"><circle cx="5" cy="4" r="1.7" fill="#d5dc9a" opacity=".4"/><path d="M22 24l-3-7m1 8 5-9" fill="none" stroke="#365d48" stroke-width="1.5" opacity=".35"/></pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h800v500H0z"/>
+ <circle cx="655" cy="100" r="126" fill="#d8ca99" opacity=".12"/>
+ <path d="M0 194Q146 124 292 193T580 172 800 187V500H0z" fill="#416b57" opacity=".6"/>
+ <path d="M0 248Q228 172 369 219T800 209V500H0z" fill="#78966e" opacity=".55"/>
+ <path d="M102 302 403 182 728 308 431 456Z" fill="#132e2f" opacity=".55" filter="url(#shade)"/>
+ <path d="m94 281 303-118 326 130v51L438 471 94 334z" fill="#3b5f50" stroke="#1c3937" stroke-width="4"/>
+ <path d="m94 281 304-118 326 130-286 135z" fill="url(#grass)" stroke="#aac38a" stroke-width="3"/>
+ <path d="m94 281 304-118 326 130-286 135z" fill="url(#dots)"/>
+ <path d="m175 302 149-58 242 97" fill="none" stroke="#486d53" stroke-width="23" stroke-linecap="round"/>
+ <path d="m175 302 149-58 242 97" fill="none" stroke="#ecdaa9" stroke-width="16" stroke-linecap="round"/>
+ <g stroke="#375147" stroke-width="3" stroke-linejoin="round">
+  <path d="m473 235 62-24 67 27-66 26v43l-63-26z" fill="#bf8259"/><path d="m536 264 66-26v43l-66 26z" fill="#996f55"/><path d="m461 232 74-44 78 46-77 31z" fill="#f2bd84"/><path d="m461 232 74-44 1 77z" fill="#d88d59"/><path d="m487 254 18 7v25l-18-8z" fill="#46736b"/><path d="m552 269 19-9v17l-19 9z" fill="#8ac9b0"/>
+  <path d="m603 315 40-15 41 16-41 19-40-18Z" fill="#d7c59b"/><path d="m640 266 11-2 1 57-14 3z" fill="#bdcfc2"/><ellipse cx="646" cy="266" rx="18" ry="8" fill="#83d7bf"/><ellipse cx="646" cy="260" rx="12" ry="8" fill="#ccf2cf"/>
+ </g>
+ <g transform="translate(302 288)">
+  <ellipse cx="4" cy="33" rx="62" ry="22" fill="#173a3a" opacity=".38"/>
+  <g stroke="#243f40" stroke-width="5"><rect x="-58" y="-36" width="24" height="74" rx="10" fill="#5b716a"/><rect x="34" y="-36" width="24" height="74" rx="10" fill="#5b716a"/><path d="M-54-22h17m-17 18h17m-17 18h17m75-36h17M38-4h17M38 14h17" stroke="#c5c6a0" stroke-width="4"/><rect x="-42" y="-50" width="84" height="88" rx="17" fill="#bf8357"/><rect x="-40" y="-50" width="80" height="51" rx="16" fill="url(#metal)"/><rect x="-28" y="-39" width="56" height="24" rx="9" fill="#2a5357"/><circle cx="-11" cy="-27" r="6" fill="#bbf2d2" stroke="#6bb8ad"/><circle cx="11" cy="-27" r="6" fill="#bbf2d2" stroke="#6bb8ad"/><rect x="-23" y="10" width="46" height="17" rx="4" fill="#e5b678"/><path d="M41 3l20 7v20" fill="none" stroke="#efd4a3" stroke-width="10"/><path d="M54 23l15 5-9 12" fill="#91b2a1"/><path d="M0-51v-23" stroke="#5d7768" stroke-width="5"/><circle cx="0" cy="-76" r="7" fill="#f0c77e"/></g>
+ </g>
+ <g transform="translate(443 337)"><ellipse cx="4" cy="20" rx="52" ry="15" fill="#163c3b" opacity=".32"/><g stroke="#244646" stroke-width="4"><path d="m-15-22-47 8 14 29 34-1M15-22l47 8-14 29-34-1" fill="#91d4bf"/><path d="m0-45 32 26-9 39-23 13-23-13-9-39z" fill="#d6e0c3"/><path d="m0-45 23 25-23 13-23-13z" fill="#8fbcaa"/><rect x="-16" y="-7" width="32" height="18" rx="5" fill="#345e63"/><circle cy="2" r="6" fill="#b9ffdf"/><circle cx="-46" cy="1" r="10" fill="#3d6061"/><circle cx="46" cy="1" r="10" fill="#3d6061"/><circle cx="-46" cy="1" r="5" fill="#8ef2d4"/><circle cx="46" cy="1" r="5" fill="#8ef2d4"/></g></g>
+ <g transform="translate(158 288)"><ellipse cx="2" cy="13" rx="24" ry="11" fill="#284f42" opacity=".6"/><path d="m0-45 31 8-8 22-23 17-28-10-6-25z" fill="#6c9b64" stroke="#3e7857" stroke-width="3"/><path d="m0-45 11 19 20-11" stroke="#a9c581" stroke-width="4" fill="none"/><path d="M-2-10v27" stroke="#7c5845" stroke-width="7"/></g>
+ <g transform="translate(36 41)"><text y="13" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="3" fill="#b8dab8">ION GAMES • A TINY WORLD OF MACHINES</text><text y="80" font-family="system-ui,sans-serif" font-size="64" font-weight="900" letter-spacing="-2" fill="#fff2cd" stroke="#213e39" stroke-width="2" paint-order="stroke">Tinheart</text><text y="126" font-family="system-ui,sans-serif" font-size="41" font-weight="800" letter-spacing="2" fill="#edc98b">MENAGERIE</text></g>
+ <g fill="#f5d994"><path d="m362 207 3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="m477 262 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="m588 367 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+</svg>
