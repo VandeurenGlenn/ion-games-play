@@ -26,3 +26,5 @@
 @media (orientation:portrait) and (min-width:375px){.brand{display:flex}.brand span{display:none}.brand svg{width:24px;height:23px}}
 @media (orientation:landscape) and (max-height:520px){.shell{padding:3px 5px}.topbar{gap:5px;margin-bottom:4px;padding-bottom:2px}.brand{font-size:.77rem}.brand svg{width:23px;height:22px}.home span{display:none}.layout{grid-template-columns:minmax(0,min(calc((100dvh - 61px)*1.222223),calc(100% - 298px))) minmax(0,1fr);gap:4px 6px}.stat{min-height:38px;padding:3px 4px;gap:1px}.stat>span{font-size:.53rem}.stat small{font-size:.55rem}.panel{padding:4px;gap:3px}.plant-tool{min-height:44px}.selection-label h2{font-size:.86rem}.selection-stats{font-size:.65rem}.dialog{gap:6px;padding:11px}.dialog h2{font-size:1.35rem}.dialog p{font-size:.77rem}.store-row{padding:5px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.pad-guide{display:block;font-size:.68rem;line-height:1.35;color:inherit;opacity:.88;margin:.2rem 0}.pad-guide[hidden]{display:none!important}body[data-pad-active] :is(button,input,select,a,summary):focus{outline:2px solid #70e4d7;outline-offset:2px}

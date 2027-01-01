@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+ <title id="title">Breakfall Brawl</title><desc id="description">Two bright armored fighters clash above a fractured floating sky bridge, with luminous particles and falling stone.</desc>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#131d38"/><stop offset=".62" stop-color="#445773"/><stop offset="1" stop-color="#c38595"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#fff3c4" stop-opacity=".85"/><stop offset=".46" stop-color="#f6bd8b" stop-opacity=".27"/><stop offset="1" stop-color="#f6bd8b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#667d99"/><stop offset=".13" stop-color="#354860"/><stop offset="1" stop-color="#141f38"/></linearGradient>
+  <linearGradient id="cyan" x2=".8" y2="1"><stop stop-color="#dcfff2"/><stop offset=".42" stop-color="#64e3d6"/><stop offset="1" stop-color="#13888f"/></linearGradient>
+  <linearGradient id="pink" x2=".8" y2="1"><stop stop-color="#ffe4ee"/><stop offset=".45" stop-color="#ff89a1"/><stop offset="1" stop-color="#b44976"/></linearGradient>
+  <linearGradient id="trail"><stop stop-color="#7bffe1" stop-opacity="0"/><stop offset="1" stop-color="#aaffed" stop-opacity=".9"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h960v540H0z"/>
+ <circle cx="640" cy="158" r="248" fill="url(#halo)"/><circle cx="640" cy="158" r="72" fill="#ffedc5" opacity=".8"/>
+ <g fill="#e1e9ff" opacity=".35"><circle cx="110" cy="65" r="2"/><circle cx="188" cy="103" r="1.5"/><circle cx="281" cy="55" r="2"/><circle cx="369" cy="102" r="1"/><circle cx="511" cy="29" r="2"/><circle cx="790" cy="74" r="1.6"/><circle cx="867" cy="46" r="2.1"/><circle cx="920" cy="149" r="1.3"/></g>
+ <g fill="#33465c" opacity=".78"><path d="M0 292l170-19 48 13-65 41-45 67-50-37z"/><path d="M206 342l140-12 33 12-55 40-30 70-52-54z"/><path d="M729 293l150-23 81 9v43l-68 70-39-55z"/></g>
+ <g fill="#273950" opacity=".83"><path d="M0 376l133-18 83 21-70 54-41 96-45-62z"/><path d="M765 414l195-32v136l-120-39z"/><path d="M84 359v-45l14-17 14 14v45l19 2v10z"/><path d="M874 396v-54l15-14 16 15v52z"/></g>
+ <g fill="#dad6cf" opacity=".16"><path d="M0 462l135-18 110 17 89-11 110 15-149 17-120-5z"/><path d="M563 485l138-20 54 3 81-18 124 18v22l-183 9z"/></g>
+ <!-- Fractured, physically plausible floating bridge silhouette -->
+ <g stroke="#111e32" stroke-width="4" stroke-linejoin="round"><path fill="url(#stone)" d="M72 377l306-9 30 33-38 25-41 84-37-23-23 32-50-67-88-33-42-10z"/><path fill="url(#stone)" d="M544 372l344 21-24 34-56 17-47 67-47-21-46 37-41-77-68-24z"/></g>
+ <g fill="#bac8d1"><path d="M72 375l307-9 17 8-10 14-309 8z"/><path d="M552 371l333 20-6 15-329-19z"/></g>
+ <g fill="none" stroke="#1b2b44" stroke-width="5"><path d="M140 375l4 24m63-26 5 24m63-27 4 25m60-26 5 18m274-12-3 23m69-19-4 23m73-17-2 23m65-18-3 24"/></g>
+ <g stroke="#ffd28a" stroke-width="3" fill="none"><path d="M345 370l-5 15 13 9-9 13 14 18m-5-31 16 4 10 18"/><path d="M564 374l8 13-10 9 6 22 17-7"/></g>
+ <g fill="#3c5269" stroke="#14233b" stroke-width="3"><path d="M419 406l31-5 17 26-10 29-34-18z"/><path d="M484 435l29-10 23 25-7 32-34-9z"/><path d="M438 482l22 8 8 30-28-7-10-19z"/><path d="M526 391l13 3 8 20-18 7-10-19z"/></g>
+ <g fill="#ffe1a2"><path d="M421 407l27-4 7 9-33 4z"/><path d="M487 438l25-11 10 10-29 10z"/></g>
+ <!-- Swept trails lead directly into the clash; no competing text or HUD. -->
+ <path d="M89 300Q231 257 422 205Q282 291 100 317z" fill="url(#trail)"/>
+ <path d="M153 339Q292 304 409 226" fill="none" stroke="#75f4e0" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+ <path d="M563 198Q677 155 818 153M597 228Q728 202 866 215" fill="none" stroke="#ff9bb5" stroke-width="8" stroke-linecap="round" opacity=".44"/>
+ <!-- Cyan fighter, thrown into a rightward attack. -->
+ <g transform="translate(353 279) rotate(21)" stroke="#10243a" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-16 17l-74 43-25-10 18-22 60-47z" fill="#173a52" stroke-width="6"/><path d="M-74 46l-32 4-20-15 17-14 39 5z" fill="url(#cyan)" stroke-width="5"/>
+  <path d="M15 22l46 42 21-16-30-56z" fill="url(#cyan)" stroke-width="6"/><path d="M58 62l28 12 23-22-17-13-24 11z" fill="#18384d" stroke-width="5"/>
+  <path d="M-35-56l55-4 37 31-20 59-66 6-26-52z" fill="url(#cyan)" stroke-width="7"/><path d="M-37-53l38-5 41 22-40 11-43-13z" fill="#b3fff0" stroke-width="3"/><path d="M-15-17l17-12 18 12-12 23-24 1z" fill="#1c4051" stroke-width="4"/><circle cx="4" cy="-11" r="6" fill="#eaffdd" stroke="#286b73" stroke-width="2"/>
+  <path d="M-54-29l-40-16-12 15 26 33 32-11z" fill="#27828b" stroke-width="6"/><path d="M-107-49l-14 9-3 24 31 16 11-13-2-26z" fill="url(#cyan)" stroke-width="5"/>
+  <path d="M25-50l74-16 18 31-70 39-21-20z" fill="url(#cyan)" stroke-width="6"/><path d="M99-73l36 0 25 19-1 35-31 18-31-16-12-26z" fill="#b8ffec" stroke-width="6"/><path d="M115-65l15-1 11 12-8 22-15 11" fill="none" stroke="#258c8b" stroke-width="4"/>
+  <path d="M-48-92l14-36 49-9 38 25 2 44-27 22-57-6-21-17z" fill="#17394f" stroke-width="7"/><path d="M-45-104l23-25 34-4 30 23 0 15-49 10z" fill="url(#cyan)" stroke-width="4"/><path d="M-7-95l54-12 4 23-10 11-45 5z" fill="#102c40" stroke-width="4"/><path d="M11-86l28-7" fill="none" stroke="#f2ffe8" stroke-width="7"/><path d="M-43-120l-16-23 40 7 22-11 25 18-37 10z" fill="#b9fff0" stroke-width="4"/>
+ </g>
+ <!-- Pink fighter recoils upward. -->
+ <g transform="translate(638 226) rotate(-35)" stroke="#261d37" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-15 20l-53 38-20-14 35-51z" fill="#9d4771" stroke-width="6"/><path d="M-68 53l-34 7-12-18 25-19 24 4z" fill="url(#pink)" stroke-width="5"/>
+  <path d="M18 22l73 31 13-21-67-46z" fill="url(#pink)" stroke-width="6"/><path d="M87 52l37 2 18-23-11-18-31 10z" fill="#442841" stroke-width="5"/>
+  <path d="M-37-57l62-2 34 31-19 62-61 7-33-57z" fill="url(#pink)" stroke-width="7"/><path d="M-32-53l45-4 36 23-40 9-45-13z" fill="#ffc2d8" stroke-width="3"/><path d="M-13-20l18-9 17 16-11 21-25-1z" fill="#432b49" stroke-width="4"/><circle cx="5" cy="-11" r="6" fill="#ffe8ec" stroke="#a75479" stroke-width="2"/>
+  <path d="M34-52l47-49 21 18-25 60-30 12z" fill="url(#pink)" stroke-width="6"/><path d="M78-112l30 1 11 25-15 24-33-4-11-25z" fill="#ffe0ec" stroke-width="6"/>
+  <path d="M-42-46l-50-14-17 19 25 32 40-4z" fill="#ad527b" stroke-width="6"/><path d="M-100-67l-23 13-3 25 27 19 21-17 0-23z" fill="url(#pink)" stroke-width="6"/>
+  <path d="M-49-91l14-36 49-9 38 25 3 44-27 22-57-6-21-17z" fill="#492d4a" stroke-width="7"/><path d="M-44-104l23-24 35-4 29 22 0 16-49 10z" fill="url(#pink)" stroke-width="4"/><path d="M-48-104l48 7 0 29-46-7-8-16z" fill="#28243d" stroke-width="4"/><path d="M-40-91l25 7" fill="none" stroke="#fff1ed" stroke-width="7"/><path d="M2-136l29-12-4 23 27 19-34-4-21-18z" fill="#ffd2e4" stroke-width="4"/>
+ </g>
+ <!-- Contact burst is geometric and non-gory. -->
+ <path d="M521 168l9 23 26-13-12 25 29 12-32 7 3 29-21-17-23 20 7-29-33-8 31-12-12-27 25 13z" fill="#fff5c3" stroke="#fac989" stroke-width="4"/>
+ <g fill="none" stroke-linecap="round"><path d="M515 177l-13-30m44 38 30-23m-68 82-23 29m69-37 34 12" stroke="#ffe0ab" stroke-width="5"/><path d="M498 198l-37-10m88 31 36-9" stroke="#fff7de" stroke-width="3"/></g>
+ <g fill="#ffe9ad"><circle cx="485" cy="150" r="4"/><circle cx="574" cy="171" r="4"/><circle cx="570" cy="256" r="3"/><circle cx="480" cy="248" r="3"/><circle cx="522" cy="279" r="4"/></g>
+ <path d="M0 0h960v540H0z" fill="none" stroke="#20324a" stroke-width="8" opacity=".55"/>
+</svg>

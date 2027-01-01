@@ -136,3 +136,5 @@ body.plan-focus .tabs button[data-tab=community] span{overflow-wrap:normal;word-
 @media(max-height:500px) and (orientation:landscape){
  .scene{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-content:start}.scene canvas{grid-column:1/-1;grid-row:1}.scene .summary{grid-column:1;grid-row:2;align-content:center;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}.scene .summary>div{flex-direction:column;gap:1px;align-items:flex-start}.scene .room-live{grid-column:2;grid-row:2;border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:44px}.scene .scene-build,.scene .run-controls{grid-column:1/-1;grid-row:3}.scene .timeline{grid-column:1/-1;grid-row:4}.scene .energy-fold{grid-column:1/-1;grid-row:5}
 }
+
+.pad-guide{display:block;font-size:.68rem;line-height:1.35;color:inherit;opacity:.88;margin:.2rem 0}.pad-guide[hidden]{display:none!important}body[data-pad-active] :is(button,input,select,a,summary):focus{outline:2px solid #70e4d7;outline-offset:2px}

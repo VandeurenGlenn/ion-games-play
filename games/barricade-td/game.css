@@ -76,3 +76,5 @@ header{border-color:#314448;background:#101b20}.brand{letter-spacing:1.9px}.bran
  .tool svg{grid-row:auto;width:20px;height:20px}
  .tool strong,.tool small{max-width:100%;white-space:nowrap;overflow:visible;font-size:10px;line-height:1.04}
 }
+
+.pad-guide{display:block;font-size:.68rem;line-height:1.35;color:inherit;opacity:.88;margin:.2rem 0}.pad-guide[hidden]{display:none!important}body[data-pad-active] :is(button,input,select,a,summary):focus{outline:2px solid #70e4d7;outline-offset:2px}

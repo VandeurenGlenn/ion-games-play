@@ -29,3 +29,20 @@
 @media (orientation:landscape) and (max-height:520px){.party-screen{padding:6px}.party-header{padding-bottom:3px}.party-header button{min-height:44px}.party-live{grid-template-columns:minmax(0,1fr) 150px;grid-template-areas:'court score' 'court actions';align-items:start;gap:5px;margin:5px auto 0}.party-board{grid-area:court;width:min(100%,calc((100dvh - 104px)*5/3));justify-self:end}.party-score{grid-area:score;grid-template-columns:1fr;gap:4px}.party-score strong{font-size:1.15rem}.party-actions{grid-area:actions;display:grid;align-content:start}.party-actions>span{margin:0;text-align:center}.party-status{padding-top:2px}.party-setup,.party-room{margin:5px auto;gap:5px}}
 .party-swap{margin-left:auto;min-width:44px;min-height:44px;background:#28344b;border:1px solid #687c9b;border-radius:6px;color:#c8e8f4;font-size:1.04rem;flex:none}
 .party-header-tools{display:flex;align-items:center;gap:4px;justify-content:end;min-width:0}.party-header-tools .party-local{max-width:70px}@media(orientation:portrait){.party-header-tools .party-local{max-width:45px}.party-header{gap:3px}.party-header h2{font-size:.77rem}}
+/* One unmistakable multiplayer entry on first open, also reachable in the
+   persistent header. Game canvas size and physical controls do not change. */
+.menu-button{justify-content:center;min-width:44px;min-height:44px;padding:5px 10px;border:1px solid #8174b8;background:#292345;color:#e3ddff;white-space:nowrap;box-shadow:inset 0 0 0 1px #b5a2ff12;font-weight:850;font-size:.81rem}
+.menu-button:hover,.menu-button[aria-expanded=true]{background:#44376a;border-color:#c3b4ff;color:#fff}
+.home{gap:4px}
+.start-choices{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;width:min(100%,345px)}
+.start-choices button{flex:1 1 124px;min-width:0;margin:0;min-height:48px;line-height:1.15;padding:6px 8px;white-space:nowrap}
+.start-choices:has(#overlay-multiplayer[hidden]){width:min(100%,210px)}
+.multiplayer-choice{background:linear-gradient(145deg,#383055,#272341);border-color:#b4a1f2;color:#f0e9ff;box-shadow:0 3px #1f193c;font-weight:900}
+.multiplayer-choice:hover{border-color:#ecdeff;background:#4b3b74}
+.multiplayer-choice span{font-size:.92em;color:#d4beff}
+.overlay .multiplayer-hint{font-size:.68rem;color:#c5b7f2;line-height:1.3}
+.multiplayer-options{display:grid;gap:8px}.mode-card{display:grid;gap:8px;border:1px solid #55567f;border-radius:8px;padding:9px;background:#1a1e36}.mode-heading{display:flex;align-items:center;justify-content:space-between;gap:6px}.mode-heading strong{font-size:.88rem;color:#eae7ff}.mode-heading small{font-size:.69rem;color:var(--muted);white-space:nowrap}.duel-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.duel-buttons button{padding:5px 7px}.mode-card>button{width:100%;border-color:#a998ff}
+#solo-options{border-bottom:0;padding-bottom:0}#solo-options button{width:100%}
+@media (orientation:portrait){.topbar{grid-template-columns:auto minmax(0,1fr) auto;gap:4px}.topbar h1{font-size:clamp(.65rem,2.7vw,.89rem);text-align:center;letter-spacing:.035em}.top-actions{min-width:0}.menu-button{font-size:.69rem;padding:4px 7px}.topbar:has(#room-chat:not([hidden])) h1{font-size:.7rem}.start-choices button{font-size:.84rem}}
+@media (orientation:portrait) and (max-width:350px){.topbar:has(#room-chat:not([hidden])) .home span{display:none}.topbar:has(#room-chat:not([hidden])) .home{min-width:30px;font-size:1.05rem}.topbar:has(#room-chat:not([hidden])) h1{font-size:.66rem}.topbar{gap:3px}.menu-button{padding:4px 5px}}
+@media (orientation:landscape) and (max-height:520px){.start-choices button{min-height:44px;font-size:.82rem}.overlay .multiplayer-hint{font-size:.63rem}}
