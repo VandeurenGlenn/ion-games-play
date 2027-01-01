@@ -146,3 +146,10 @@
 .city-map-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.city-map-picker button{min-height:36px;font-size:.73rem;padding:5px}.city-map-picker button[aria-pressed=true]{border-color:#6bf0d4;background:#153b48;color:#e5fff7}#city-map-attribution{font-size:.62rem;line-height:1.15;margin:0}#city-map-attribution a,#city-osm-credit a{color:#a7f0e2}#city-osm-credit{position:absolute;z-index:4;bottom:2px;left:8px;font-size:.57rem;padding:2px 4px;background:#0d2236cc;border-radius:4px}#game[data-mode=city] #city-osm-credit{pointer-events:auto}
 @media(max-height:500px) and (orientation:landscape){.city-map-picker button{padding:3px}#city-map-attribution{font-size:.53rem}}
 .touch .city-map-picker button{min-height:44px}
+
+/* Diest: readable current street and next OSM street without squeezing the map. */
+#city-navigation .city-nav-copy #city-district {font-size:.77rem;letter-spacing:0;line-height:1.15;overflow-wrap:anywhere}
+#city-next-street {color:#b4efdb;line-height:1.12;overflow-wrap:anywhere}
+#city-navigation:has(#city-next-street:not([hidden])) ~ #city-stunt {bottom:145px}
+@media(max-width:440px){#city-navigation .city-nav-copy #city-district{font-size:.65rem}#city-navigation:has(#city-next-street:not([hidden])) ~ #city-stunt{bottom:134px}}
+@media(max-height:500px) and (orientation:landscape){#city-navigation:has(#city-next-street:not([hidden])) ~ #city-stunt{bottom:126px}}
