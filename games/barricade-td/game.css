@@ -29,3 +29,44 @@ header{border-color:#314448;background:#101b20}.brand{letter-spacing:1.9px}.bran
  header{height:44px;min-height:44px;padding:0 8px}main{display:grid;grid-template-columns:35% minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:5px;row-gap:3px;padding:3px 5px}.mission{grid-column:1;min-width:0}.mission-select{min-height:44px}.mission-select strong{font-size:12px}.stars{font-size:12px}.store{padding:0 5px}.store span{display:none}.hud{grid-column:2;margin:0;min-height:44px}.hud>div{padding:3px 6px}.hud small{display:none}.layout{grid-column:1/-1;grid-template-columns:minmax(0,60%) minmax(0,1fr);gap:5px;height:calc(100dvh - 98px);align-items:stretch}.battle{height:100%;align-self:stretch}.board-top{min-height:18px;padding:2px 5px}.board-caption{min-height:19px;max-height:24px;padding:2px 5px;overflow:hidden}.wave-controls{position:static;width:auto;padding:3px 5px;flex:none}.wave-controls .primary{padding:0 5px;font-size:12px}.speeds button{min-width:32px}.battle canvas{flex:1;min-height:0;height:0;width:100%;aspect-ratio:auto}aside{position:relative;padding:0;overflow:auto;display:flex;flex-direction:column}.panel-title{padding:3px 5px}.panel-title>div{display:block}.panel-title .tiny{display:none}.panel-title h2{font-size:13px}.panel-title .icon{min-height:44px}.tools{padding:0 4px;grid-template-columns:repeat(4,1fr);gap:3px}.tool{min-height:45px;padding:2px 1px}.hint{display:none}.has-structure .details{order:1;margin:4px;padding:4px}.details{margin:4px}.details .tiny{display:none}.details h3{font-size:12px;margin:0 0 2px}.stats{font-size:10px;margin:0 0 3px}.upgrades{grid-template-columns:repeat(2,minmax(0,1fr))}.rules{display:none}footer{display:none}.board-caption span:not(#notice){display:none}.board-caption #notice{min-width:0;text-align:left}
 }
 .achievement-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:8px}.achievement-list>div{display:flex;justify-content:space-between;align-items:center;gap:4px;background:#14282d;border:1px solid #39565a;padding:6px;border-radius:4px;font-size:10px;color:#c0d0ce}.achievement-list b{color:#f6cb59;white-space:nowrap}.mission-row .mission-tile .tiny{color:#a7c7c3}.mission-row .mission-tile:disabled{opacity:.55}
+/* One full-width battle surface, action belt below the stage only. */
+.launch-meter{height:3px;background:#223337;overflow:hidden}
+.launch-meter i{display:block;width:100%;height:100%;background:#f6cb59;transition:width .15s linear}
+.battle.imminent .launch-meter i,.battle.danger .launch-meter i{background:#ff825f}
+.battle.imminent #status,.battle.danger #status{color:#ff997d;font-weight:900}
+.battle.danger{border-color:#e66c48}
+.battle.danger .board-top{background:#542d28}
+@media(min-width:761px) and (min-height:501px){
+ main{max-width:min(1280px,max(710px,calc((100dvh - 277px)*14/9)));padding:5px 9px}
+ .layout{display:flex;flex-direction:column;gap:6px}
+ .battle,aside{width:100%;height:auto}.battle canvas{height:auto;max-height:none;min-height:0;aspect-ratio:14/9}
+ aside{display:grid;grid-template-columns:1fr;gap:2px;position:relative;padding:4px 5px}
+ .panel-title{position:absolute;right:5px;top:4px;padding:0;z-index:2}.panel-title>div{display:none}
+ .tools{padding:0 49px 0 0;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+ .tool{grid-template-columns:24px minmax(0,1fr);padding:3px;column-gap:3px;min-height:44px}.tool svg{width:24px;height:24px}.tool strong{font-size:10px}
+ .hint,.rules{display:none}.details{display:none}.has-structure .details{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px;align-items:center;margin:2px 0 0;padding:5px;order:1}
+ .details .tiny{display:none}.details h3{grid-column:1;grid-row:1;margin:0;font-size:13px}.stats{grid-column:1;grid-row:2;margin:0}.upgrades{grid-column:2;grid-row:1/3;grid-template-columns:repeat(4,minmax(0,1fr))}.upgrades button{font-size:10px}.details #build{grid-column:2}.board-caption{min-height:25px;padding:3px 6px}
+}
+@media(max-height:500px) and (min-width:650px){
+ main{display:block;max-width:min(100%,690px);padding:3px 6px}
+ .mission{display:flex;min-height:44px}.mission .stars{margin-left:auto}.hud{margin:3px 0}
+ .layout{display:flex;flex-direction:column;gap:4px;height:auto;align-items:stretch}
+ .battle{height:auto;align-self:stretch}.battle canvas{display:block;flex:none;width:min(100%,calc(max(200px,100dvh - 128px)*14/9));height:auto;aspect-ratio:14/9;min-height:0;margin:auto}
+ .wave-controls{position:static;width:auto;z-index:auto}.board-caption{min-height:19px}
+ aside{position:relative;width:100%;display:flex;flex-direction:column;overflow:visible;padding:3px 4px}
+ .panel-title{position:absolute;right:4px;top:3px;padding:0}.panel-title>div{display:none}
+ .tools{grid-template-columns:repeat(8,minmax(0,1fr));padding:0 46px 0 0}.tool{min-height:44px;padding:2px 1px}.tool svg{width:20px;height:20px}
+ .details{display:none}.has-structure .details{display:block;order:1;margin:3px 0 0}.upgrades{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+/* Fit the desktop action belt with the full board; landscape keeps the launch
+   visible and permits natural scroll into the construction/upgrade belt. */
+@media(min-width:761px) and (min-height:501px){
+ header{min-height:48px;height:48px}.hud{margin:4px 0}.hud>div{padding:4px 8px}.hud strong{font-size:20px}.hud small{font-size:9px}
+ main{max-width:min(1280px,max(630px,calc((100dvh - 365px)*14/9)))}
+ body:has(aside.has-structure) main{max-width:min(1280px,max(630px,calc((100dvh - 410px)*14/9)))}
+}
+@media(max-height:500px) and (min-width:650px){
+ main{display:grid;grid-template-columns:35% minmax(0,1fr);grid-template-rows:auto auto;gap:3px;max-width:690px}
+ .mission{grid-column:1;min-width:0}.hud{grid-column:2;margin:0;min-width:0}.layout{grid-column:1/-1}
+ .battle canvas{width:min(100%,calc(max(160px,100dvh - 189px)*14/9))}
+}

@@ -14,7 +14,7 @@
  </div>
  <div class="driveStage"><canvas id="roverCanvas" aria-label="Drive the mining rover through a mine of excavatable rock and ores"></canvas>
   <div class="driveHUD"><div class="tile"><span class="label" id="driveLayer">SURFACE</span><b id="driveStatus">BASE CAMP</b></div><div class="driveHUDRight"><div id="driveReturn">DOCKED · FULL FUEL</div><div id="hullText" class="hullMini">HULL · 100/100 HP</div><button id="openWorkshopQuick">▣ WORKSHOP</button></div></div>
-  <div id="steeringFeedback" class="steeringFeedback" hidden aria-hidden="true"><span id="steeringKnob"></span></div><div class="driveBottom"><span id="cargoValue">CARGO VALUE · 0 C</span><span id="driveLocation">GRID 0 / 0</span></div>
+  <div id="steeringFeedback" class="steeringFeedback" hidden aria-hidden="true"><span id="steeringKnob"></span></div><div class="driveBottom"><span id="cargoValue">CARGO VALUE · 0 C</span><span id="driveLocation" hidden>GRID 0 / 0</span><span id="driveObjective">FIRST HAUL · 0/4 ORE</span></div>
  </div>
  <div class="driveBanner" id="driveBanner" role="status" aria-live="polite"><span class="lamp"></span><span id="driveEvent">Steer down to drill. Find ore and return to the station before fuel runs out.</span></div>
  <div class="driveControls">
@@ -39,7 +39,7 @@
 <section class="card"><div class="cardHead"><div><h2>Journey below</h2><small>DISCOVER SIX WORLDS</small></div><span class="badge" id="worldLevel">01 / 06</span></div><div class="worldname" id="next">Next: Crystal Caverns</div><div class="worldBar"><span id="bar"></span></div><div class="worldmeta"><span id="progress">0 / 100 m</span><span id="remaining">100 m left</span></div><div id="milestones" class="milestones"></div></section>
 <section class="record-holder"><details class="card record-card"><summary>Expedition record <span id="recordSummary"></span></summary><div class="recordline"><span>DEEPEST POINT</span><b id="best">0 m</b></div><div class="recordline"><span>SURGES COLLECTED</span><b id="surges">0</b></div><div class="recordline"><span>RIFTS BROKEN</span><b id="riftCount">0</b></div><div class="recordline"><span>REBIRTHS</span><b id="rebirths">0</b></div></details><button id="prestige" class="rebirth" disabled>REBIRTH · UNLOCK AT 10,000 m</button></section>
 </aside></div>
-<footer class="footer"><span>DEEP FRONTIER · v0.7.3</span><span>Progress autosaves in this browser.</span></footer>
+<footer class="footer"><span>DEEP FRONTIER · v0.7.4</span><span>Progress autosaves in this browser.</span></footer>
 </main>
 <div id="rebirthModal" hidden role="dialog" aria-modal="true" aria-labelledby="rebirthTitle">
  <div class="rebirth-dialog">

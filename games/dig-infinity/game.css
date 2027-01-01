@@ -347,3 +347,6 @@ body.drive-mode .driveOptions,.touch-controls .driveOptions{grid-template-column
  .shopFooter{padding:5px 10px}.shopFooter #installPart{min-height:38px}
 }
 .reduce-decorative-effects .loot{animation:none}.effects-option{display:flex;align-items:center;gap:8px;min-height:44px;font-size:12px;color:#b9ccc0;font-weight:650}.effects-option input{width:18px;height:18px;accent-color:var(--accent)}
+/* A compact actionable expedition target replaces the low-value grid readout. */
+#driveObjective{color:#e9ffad;letter-spacing:.04em;text-align:right;max-width:65%;white-space:normal;line-height:1.2}
+.shopFooter .shopHint.reserve-warning{color:#ffd087;font-weight:800}
