@@ -174,3 +174,78 @@
 @media(max-height:500px) and (orientation:landscape){.city-route-shell{min-height:0;max-height:none;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:auto auto auto auto auto;gap:5px}.city-route-header{grid-column:1/-1}.city-route-toolbar{grid-column:1}.city-route-shell #city-route-canvas{grid-column:1;grid-row:3/6;height:210px;min-height:165px;max-height:55dvh}.city-route-shell #city-route-destinations{grid-column:2;grid-row:2/4;max-height:110px}.city-route-shell #city-route-summary{grid-column:2;grid-row:4}.city-route-actions{grid-column:2;grid-row:5}.city-route-tip{grid-column:1/-1}}
 
 #city-target{font-size:.61rem;font-weight:800;letter-spacing:0;padding:0}
+
+/* Solo city contract board: keyboard/touch, scrolls independently on small displays. */
+#city-objective-dialog{width:min(92vw,620px);max-height:min(86dvh,720px);padding:0;border:1px solid #40647d;border-radius:12px;background:#102633;color:#e5f4f4;overflow:auto;box-shadow:0 12px 50px #08111bcc}
+#city-objective-dialog::backdrop{background:#020811b8}
+#city-objective-dialog section{padding:14px}
+#city-objective-dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;background:#102633;padding:8px 0;z-index:1}
+#city-objective-dialog h2,#city-objective-dialog p{margin:0 0 5px}
+#city-objective-summary{font-size:.77rem;color:#a6c8cc}
+#city-objective-close{min-width:44px;min-height:44px}
+#city-objective-list{display:grid;gap:8px}
+.city-objective-card{width:100%;display:flex;flex-direction:column;text-align:left;gap:6px;min-height:64px;padding:12px;border:1px solid #3c6171;border-radius:8px;background:#193847;color:#e5f5f4}
+.city-objective-card strong{font-size:1rem}
+.city-objective-card span{font-size:.81rem;line-height:1.35;color:#c0d8dd}
+.city-objective-card small{color:#7ce6bc;font-weight:700}
+.city-objective-card:disabled{opacity:.55}
+
+/* Garage: compare a proposed upgrade with the fitted machine, then explicitly
+   confirm. Three capacity segments and two individual, reusable tiers. */
+#garage-panel[data-tab=performance] .garage-footer{align-items:stretch}
+#garage-panel[data-tab=performance] #garage-status{grid-column:1/-1}
+#garage-panel[data-tab=performance] #garage-revert{grid-column:2;grid-row:2}
+#garage-panel #tune-budget-meter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#garage-panel #tune-budget-meter>span{height:5px;border-radius:4px;background:#233b4b;border:1px solid #476575}
+#garage-panel #tune-budget-meter>span[data-fill=fitted]{background:#6ce5d2;border-color:#94fff0}
+#garage-panel #tune-budget-meter>span[data-fill=preview]{background:#e2b96b;border-color:#ffe0a2}
+#garage-panel #tune-budget-meter>span[data-fill=remove]{background:#8c5550;border-color:#eaa18b}
+#garage-panel #tuning .tune-item{display:grid;grid-template-columns:38px minmax(0,1fr);gap:4px;padding:5px;background:#102732;border:1px solid #3b586b;border-radius:6px;min-width:0}
+#garage-panel .tune-tier-head{display:grid;gap:2px 6px;grid-column:1/-1;grid-template-columns:minmax(0,1fr) auto;align-items:center;min-width:0}
+#garage-panel .tune-tier-head b{font-size:.77rem;color:#e3faf6}
+#garage-panel .tune-tier-head small{grid-column:1/-1;font-size:.62rem;color:#adbec8}
+#garage-panel .tune-tiers{display:flex;gap:3px}
+#garage-panel .tune-tiers>span{display:grid;place-items:center;min-width:23px;height:20px;font-size:.62rem;font-weight:900;color:#9eb0bd;background:#243745;border:1px solid #576d7a;border-radius:4px}
+#garage-panel .tune-tiers>span[data-fill=fitted]{color:#cefff5;background:#27574d;border-color:#68dbb8}
+#garage-panel .tune-tiers>span[data-fill=owned]{color:#ffe0ae;background:#553f2b;border-color:#aa874f}
+#garage-panel .tune-tiers>span[data-preview=true]{outline:1px solid #f6d79d;outline-offset:1px}
+#garage-panel #tuning .tune-item .garage-tile[data-untune]{grid-template-columns:1fr;place-items:center;padding:3px}
+#garage-panel #tuning .tune-item .garage-tile[data-untune] small{display:none}
+#garage-panel #tuning .garage-delta-row{grid-row:3}
+#garage-panel #tune-detail{color:#e8cfa3}
+#garage-panel .garage-reward-tag{grid-column:1/-1;grid-row:5;color:#ffdfa0;font-size:.55rem;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
+#garage-panel #garage-rewards .garage-tile{min-height:44px}
+#garage-panel #garage-rewards [data-earned=true] .garage-badge{color:#9fffc9}
+@media(max-width:699px),(max-height:500px){
+ #garage-panel #tuning .tune-item{padding:4px;gap:3px;grid-template-columns:34px minmax(0,1fr)}
+ #garage-panel .tune-tier-head small{font-size:.58rem}
+ #garage-panel #tuning .tune-item .garage-tile{min-height:44px;padding:4px 5px}
+ #garage-panel #tuning .tune-item .garage-tile[data-untune]{min-height:44px}
+ #garage-panel #tuning .tune-tiers>span{height:18px}
+}
+
+/* Read-only career roadmap; no additional vertical row in the start card. */
+#career-action-row{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:5px;align-items:stretch}
+#career-roadmap-open{min-width:58px;min-height:33px;padding:4px 7px;font-size:.67rem;color:#dbf9f1;border-color:#629a9e;background:#112c3b}
+#career-roadmap{width:min(590px,calc(100vw - 18px));max-width:100%;max-height:min(84dvh,740px);padding:0;border:1px solid #6cbbb1;border-radius:12px;background:#102234;color:#e8f7f5;box-shadow:0 12px 50px #010811cc;overflow:hidden}
+#career-roadmap[open]{display:flex;flex-direction:column}
+#career-roadmap::backdrop{background:#061020d9}
+#career-roadmap header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #466a72;background:#103b42}
+#career-roadmap h2{margin:0;color:#e9fff7;font-size:1.28rem}
+#career-roadmap-summary{margin:3px 0 0;color:#b9dad5;font-size:.78rem}
+#career-roadmap-close{min-width:64px;min-height:44px;background:#19364a}
+#career-roadmap-content{overflow:auto;overscroll-behavior:contain;padding:7px 12px 12px;min-height:0;scrollbar-color:#649795 #102234;position:relative}
+#career-roadmap-content h3{margin:9px 0 5px;color:#99eedb;font-size:.9rem;letter-spacing:.03em}
+#career-roadmap-content ol{padding:0;margin:0;list-style:none;display:grid;gap:5px}
+#career-roadmap-content li{display:grid;gap:3px;padding:7px 9px;border:1px solid #354d63;border-radius:7px;background:#162c40}
+#career-roadmap-content li[data-career-status=current]{border-color:#69e6cb;background:#183c42}
+#career-roadmap-content li[data-career-status=complete]{border-color:#4b8679;background:#152f35}
+.career-roadmap-row-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.91rem}
+.career-roadmap-badge{font-size:.65rem;white-space:nowrap;font-weight:800;color:#b9c9d3}
+[data-career-status=current] .career-roadmap-badge{color:#8fffe3}
+[data-career-status=complete] .career-roadmap-badge{color:#a7ead1}
+#career-roadmap-content p{margin:0;color:#e3edf2;font-size:.77rem;line-height:1.25}
+#career-roadmap-content small{color:#bbced7;font-size:.67rem}
+#career-roadmap-content .career-roadmap-reward{color:#ffe0a6;font-weight:750}
+@media(max-width:440px){#career-action-row #career-roadmap-open{min-height:44px;padding:4px 6px}#career-roadmap header{padding:8px 10px}#career-roadmap h2{font-size:1.11rem}#career-roadmap-content{padding:6px 8px 10px}#career-roadmap-content li{padding:6px 7px}}
+@media(max-height:500px) and (orientation:landscape){#career-roadmap{max-height:91dvh}#career-roadmap header{padding:6px 10px}#career-roadmap-close{min-height:35px}#career-roadmap-content{padding:4px 9px 9px}#career-action-row #career-roadmap-open{min-height:34px}}
