@@ -153,3 +153,24 @@
 #city-navigation:has(#city-next-street:not([hidden])) ~ #city-stunt {bottom:145px}
 @media(max-width:440px){#city-navigation .city-nav-copy #city-district{font-size:.65rem}#city-navigation:has(#city-next-street:not([hidden])) ~ #city-stunt{bottom:134px}}
 @media(max-height:500px) and (orientation:landscape){#city-navigation:has(#city-next-street:not([hidden])) ~ #city-stunt{bottom:126px}}
+
+/* Solo free-roam route planner. The normal HUD stays compact and the map opens
+ * in a responsive dialog instead of interpreting tiny minimap pixels blindly. */
+#game[data-mode=city] #map[data-route-picker=true]{pointer-events:auto;cursor:pointer;touch-action:manipulation;outline-offset:2px}
+#city-auto-drive{grid-column:1/-1;min-height:31px;padding:4px 5px;font-size:.68rem;color:#c0ffe3;border-color:#5bccab;background:#164a45}
+#city-auto-drive[aria-pressed=true]{color:#fff2b0;border-color:#f4d893;background:#4b442b}
+#city-auto-drive:disabled{opacity:.6}
+#city-route-picker{padding:0;border:1px solid #6ccbbd;background:#112536;color:#e5f4f3;border-radius:13px;width:min(760px,calc(100vw - 20px));max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px);overflow:auto;box-shadow:0 12px 50px #000b}
+#city-route-picker::backdrop{background:#030b15d9}
+.city-route-shell{display:grid;grid-template-rows:auto auto minmax(130px,1fr) auto auto auto auto;gap:7px;padding:12px;min-height:min(610px,calc(100dvh - 22px));max-height:calc(100dvh - 22px)}
+.city-route-header{display:flex;align-items:center;justify-content:space-between;gap:8px}.city-route-header small{font-size:.61rem;color:#8ce5d2;font-weight:800;letter-spacing:.1em}.city-route-header h2{margin:2px 0;font-size:1.28rem}.city-route-header button{min-width:40px;font-size:1.5rem}
+.city-route-toolbar{display:grid;grid-template-columns:auto auto 1fr 40px 40px;gap:5px}.city-route-toolbar button{min-height:34px;padding:4px 10px}
+#city-route-canvas{display:block;width:100%;height:100%;min-height:190px;max-height:52dvh;touch-action:none;cursor:crosshair;background:#0c2232;border:1px solid #577785;border-radius:8px}
+#city-route-destinations{display:flex;gap:5px;flex-wrap:wrap;max-height:100px;overflow:auto;align-content:start}#city-route-destinations button{font-size:.67rem;padding:5px 8px;min-height:29px}#city-route-destinations button[aria-pressed=true]{border-color:#ffe69a;color:#fff4bb;background:#403c2e}
+#city-route-summary{font-size:.76rem;margin:0;color:#d4ede8;line-height:1.25;min-height:1.2em}
+.city-route-actions{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px}.city-route-actions button{min-height:41px;padding:5px 9px;font-size:.77rem}
+.city-route-tip{margin:0;color:#a6c4ce;font-size:.66rem;line-height:1.2}
+@media(max-width:440px){.city-route-shell{gap:6px;padding:8px;min-height:min(660px,calc(100dvh - 22px))}#city-route-canvas{min-height:210px;max-height:47dvh}.city-route-header h2{font-size:1.12rem}#city-route-destinations{max-height:105px}#city-auto-drive{min-height:30px;font-size:.59rem}.city-route-actions button{font-size:.7rem}}
+@media(max-height:500px) and (orientation:landscape){.city-route-shell{min-height:0;max-height:none;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:auto auto auto auto auto;gap:5px}.city-route-header{grid-column:1/-1}.city-route-toolbar{grid-column:1}.city-route-shell #city-route-canvas{grid-column:1;grid-row:3/6;height:210px;min-height:165px;max-height:55dvh}.city-route-shell #city-route-destinations{grid-column:2;grid-row:2/4;max-height:110px}.city-route-shell #city-route-summary{grid-column:2;grid-row:4}.city-route-actions{grid-column:2;grid-row:5}.city-route-tip{grid-column:1/-1}}
+
+#city-target{font-size:.61rem;font-weight:800;letter-spacing:0;padding:0}
