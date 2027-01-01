@@ -249,3 +249,16 @@
 #career-roadmap-content .career-roadmap-reward{color:#ffe0a6;font-weight:750}
 @media(max-width:440px){#career-action-row #career-roadmap-open{min-height:44px;padding:4px 6px}#career-roadmap header{padding:8px 10px}#career-roadmap h2{font-size:1.11rem}#career-roadmap-content{padding:6px 8px 10px}#career-roadmap-content li{padding:6px 7px}}
 @media(max-height:500px) and (orientation:landscape){#career-roadmap{max-height:91dvh}#career-roadmap header{padding:6px 10px}#career-roadmap-close{min-height:35px}#career-roadmap-content{padding:4px 9px 9px}#career-action-row #career-roadmap-open{min-height:34px}}
+
+/* Graphics render preference is separate from the driving/save state. */
+#graphics-open{font-size:1.0rem;padding:3px 6px}
+#neon-graphics{position:fixed;inset:0;margin:auto;width:min(400px,94vw);max-height:90dvh;overflow:auto;border:1px solid #6cbbb1;border-radius:12px;padding:14px;background:#102234;color:#e8f7f5;box-shadow:0 12px 50px #010811cc}
+#neon-graphics::backdrop{background:#061020d9}#neon-graphics form{display:grid;gap:12px}#neon-graphics .graphics-head{display:flex;justify-content:space-between;align-items:center;gap:8px}#neon-graphics h2,#neon-graphics p{margin:0}#neon-graphics p,#neon-graphics small{font-size:.83rem;color:#c0d8dd}
+#graphics-options{display:grid;gap:8px}#graphics-options button{display:grid;text-align:left;gap:4px;padding:10px;min-height:44px;background:#172e42;border:1px solid #526b7c}#graphics-options button[aria-pressed=true]{border-color:#69e6cb;background:#183c42}#graphics-options button span{font-size:.75rem;color:#bad0d8}#neon-graphics .graphics-head button{min-height:44px}
+@media(max-width:380px){header #graphics-open{min-width:30px;padding:3px 5px}header{gap:4px}header #garage{padding-inline:6px}}
+
+/* Scenic catalogue stays inside the existing scrollable destination list. */
+#city-route-destinations [data-discovery-toggle]{min-height:44px;background:#224250;color:#ffe1a0;font-weight:800;border-color:#a7804f}
+#city-route-destinations[data-scenic=true] [data-discovery]{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;gap:2px;min-height:44px;max-width:100%;flex:1 1 32%;padding:5px 8px;white-space:normal}
+#city-route-destinations [data-discovery] strong{font-size:.72rem;line-height:1.15}
+#city-route-destinations [data-discovery] small{font-size:.6rem;line-height:1.12;color:#b5d7cf}
