@@ -424,3 +424,20 @@
  #game.touch[data-mode=city] #city-navigation[data-navigation=active] #city-district{display:none}
  #game.touch[data-mode=city] #city-navigation[data-navigation=active] .city-nav-copy{line-height:1.10}
 }
+/* Inline city direction badge: no extra HUD row on short landscape phones. */
+#city-gear{display:inline-block;margin-inline-start:2px;padding:0 3px;border:1px solid #6c8797;border-radius:4px;color:#c9e8e4;font-weight:900;letter-spacing:0;font-size:.95em;line-height:1.12;vertical-align:baseline}
+#city-gear[data-gear=R]{color:#ffe0a6;border-color:#ffc46d;background:#382c21}
+#city-gear[data-gear=HOLD]{color:#9ff4e3;border-color:#73cfbe;background:#153b3e}
+
+
+/* A paused contract remains resumable until the driver explicitly cancels. */
+.city-contract-status{display:grid;gap:6px;padding:12px;margin:0 0 10px;border:1px solid #5b998f;border-radius:8px;background:#1a3b43}
+.city-contract-status[hidden]{display:none}
+.city-contract-status[data-result="failed"],.city-contract-status[data-result="cancelled"]{border-color:#b48468;background:#3a302f}
+.city-contract-status>small{font-size:.72rem;color:#aadbd4;font-weight:700}
+.city-contract-status>p{font-size:.82rem;line-height:1.35;color:#e5f4f4}
+.city-contract-status>strong{font-size:1.05rem}
+.city-contract-status progress{width:100%;height:9px;accent-color:#6ce5d2}
+.city-contract-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.city-contract-actions>button{min-height:44px;min-width:0;font-size:.81rem;padding:8px}
+.city-objective-card .city-objective-pickup{font-size:.76rem;color:#b5dce1}
