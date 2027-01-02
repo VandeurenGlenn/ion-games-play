@@ -262,3 +262,24 @@
 #city-route-destinations[data-scenic=true] [data-discovery]{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;gap:2px;min-height:44px;max-width:100%;flex:1 1 32%;padding:5px 8px;white-space:normal}
 #city-route-destinations [data-discovery] strong{font-size:.72rem;line-height:1.15}
 #city-route-destinations [data-discovery] small{font-size:.6rem;line-height:1.12;color:#b5d7cf}
+/* Immediate camera switch without opening a blocking overlay while driving. */
+#camera-view{min-width:36px;min-height:34px;padding:3px 6px;font-size:1.05rem}
+#game[data-mode=garage] #camera-view,#game[data-mode=city-ready] #camera-view{display:none}
+@media(max-width:420px){#camera-view{min-width:32px;padding:2px 4px}#game[data-mode=city] header .wordmark i,#game[data-mode=race] header .wordmark i,#game[data-mode=countdown] header .wordmark i{display:none}}
+
+/* Meter-scale original chassis thumbnails share the showroom's real profiles;
+   a comparison does not hide the selected candidate or alter its price. */
+#garage-panel .garage-car-tile{grid-template-rows:auto auto auto;gap:3px 4px;align-content:start}
+#garage-panel .garage-car-art{display:block;width:100%;height:62px;grid-column:1/-1;grid-row:1;background:radial-gradient(ellipse at 50% 70%,#395968,#142c3d 78%);border:1px solid #3c6171;border-radius:4px}
+#garage-panel .garage-car-tile b,#garage-panel .garage-car-tile .garage-badge{grid-row:2}
+#garage-panel .garage-car-tile small{grid-row:3}
+#garage-panel #garage-compare{grid-column:2;grid-row:1;align-self:start;min-height:34px;padding:4px 8px;font-size:.67rem;color:#c7f5eb;background:#203d49;border-color:#587986;white-space:nowrap}
+#garage-panel #garage-compare[aria-pressed=true]{color:#ffdc9b;background:#4b3b2b;border-color:#c49c59}
+#garage-panel .garage-footer:has(#garage-compare:not([hidden])) #garage-status{grid-column:1;grid-row:1;align-self:center}
+#garage-panel .garage-footer:has(#garage-compare:not([hidden])) #garage-confirm{grid-column:1;grid-row:2}
+#garage-panel .garage-footer:has(#garage-compare:not([hidden])) #garage-revert{grid-column:2;grid-row:2}
+#garage-panel[data-comparing=true] #garage-status{color:#ffe0a2}
+@media(max-width:699px),(max-height:500px){
+ #garage-panel .garage-car-art{height:46px}
+ #garage-panel #garage-compare{min-height:34px;padding:4px 6px;font-size:.63rem}
+}
