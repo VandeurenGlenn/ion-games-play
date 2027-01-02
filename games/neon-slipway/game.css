@@ -384,3 +384,43 @@
 #city-route-destinations [data-motorway]{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;gap:3px;min-height:44px;max-width:100%;padding:5px 8px;white-space:normal;border-color:#a7804f}
 #city-route-destinations [data-motorway] strong{font-size:.72rem;line-height:1.15}
 #city-route-destinations [data-motorway] small{font-size:.6rem;line-height:1.12;color:#b5d7cf}
+
+/* The HTML shell paints before importing the large game module or creating WebGL. */
+.neon-loading{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow:auto;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:radial-gradient(ellipse at 68% 12%,#1d3d47 0%,transparent 55%),linear-gradient(125deg,#0b1420,#111e2a 56%,#08111a);color:#eaf7ff}
+.neon-loading[hidden],.neon-loading [hidden]{display:none!important}
+.neon-loading-card{position:relative;width:min(100%,520px);border:1px solid #547985;padding:clamp(20px,5vw,39px);background:#101b28ed;box-shadow:0 12px 64px #03101699;border-radius:20px;overflow:hidden}
+.neon-loading-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(130deg,transparent 0 42px,#74f6e004 43px 44px);z-index:0}
+.neon-loading-card>*{position:relative;z-index:1}
+.neon-loading-mark{display:flex;gap:7px;align-items:center;margin-bottom:18px;height:20px;transform:skewX(-28deg);transform-origin:left center}
+.neon-loading-mark i{display:block;width:40px;height:10px;border-radius:2px;background:#67f8d7;box-shadow:0 0 20px #65f8da66}
+.neon-loading-mark i:nth-child(2){width:28px;opacity:.7}.neon-loading-mark i:nth-child(3){width:15px;opacity:.4}
+.neon-loading-card>small{font-size:.72rem;letter-spacing:.16em;font-weight:800;color:#80a8b8}
+.neon-loading-card h1{font-size:clamp(1.7rem,6vw,3rem);line-height:1.04;margin:10px 0 24px;color:#edfffd;letter-spacing:-.04em}
+.neon-loading-card h1 span{color:#67f8d7}
+#neon-loading-status{margin:0 0 10px;font-weight:750;color:#cce7ef}
+#neon-loading-progress{display:block;width:100%;height:13px;border:0;border-radius:6px;overflow:hidden;background:#283c48;accent-color:#66ead4}
+#neon-loading-progress::-webkit-progress-bar{background:#283c48;border-radius:6px}
+#neon-loading-progress::-webkit-progress-value{background:linear-gradient(90deg,#35adad,#79fce1);border-radius:6px}
+#neon-loading-progress::-moz-progress-bar{background:linear-gradient(90deg,#35adad,#79fce1);border-radius:6px}
+#neon-loading-detail{font-size:.78rem;color:#97b2be;margin:10px 0 20px}
+.neon-loading-footer{display:flex;justify-content:space-between;gap:8px;padding-top:15px;border-top:1px solid #314653;font-size:.62rem;font-weight:800;letter-spacing:.12em;color:#819ba7}
+#neon-loading-error{color:#efc4b8;font-size:.9rem;line-height:1.45;margin:12px 0}
+#neon-loading-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:15px 0}
+#neon-loading-actions button,#neon-loading-actions a{min-height:44px;padding:10px 17px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+#neon-loading-actions a{color:#9fe5df;border:1px solid #42656d;border-radius:7px}
+@media(max-height:450px){.neon-loading-card{padding:18px 24px}.neon-loading-mark{margin-bottom:8px;height:14px}.neon-loading-card h1{margin:8px 0 12px;font-size:clamp(1.5rem,4vw,2.1rem)}#neon-loading-detail{margin:6px 0 12px}.neon-loading-footer{padding-top:8px}}
+#neon-loading-progress:indeterminate::-webkit-progress-bar{background:linear-gradient(90deg,#283c48 0%,#283c48 40%,#68ead4 50%,#283c48 60%,#283c48 100%);background-size:230% 100%;animation:neon-loading-sweep 1.4s linear infinite}
+#neon-loading-progress:indeterminate::-moz-progress-bar{background:linear-gradient(90deg,#283c48,#68ead4,#283c48);background-size:230% 100%;animation:neon-loading-sweep 1.4s linear infinite}
+@keyframes neon-loading-sweep{from{background-position:100% 0}to{background-position:-100% 0}}
+@media(prefers-reduced-motion:reduce){#neon-loading-progress:indeterminate::-webkit-progress-bar,#neon-loading-progress:indeterminate::-moz-progress-bar{animation:none}}
+
+/* Free exploration keeps a compact map launcher, not a fictional active route. */
+#city-navigation[data-navigation=idle]{width:min(230px,40%);grid-template-columns:minmax(0,1fr) 44px}
+#city-navigation[data-navigation=idle] .city-nav-copy{grid-column:1;grid-row:1}
+#city-navigation[data-navigation=idle] #city-target{grid-column:2;grid-row:1;min-width:44px;min-height:44px}
+#city-navigation[data-navigation=idle] #city-enter{grid-column:1/-1;grid-row:2}
+@media (max-height:500px) and (orientation:landscape){.touch #city-navigation[data-navigation=idle]{width:min(194px,35vw);grid-template-columns:minmax(0,1fr) 44px}.touch #city-navigation[data-navigation=idle] .city-nav-copy{grid-column:1;grid-row:1}.touch #city-navigation[data-navigation=idle] #city-target{grid-column:2;grid-row:1}.touch #city-navigation[data-navigation=idle] #city-enter{grid-column:1/-1;grid-row:2}}
+@media (orientation:landscape) and (max-height:360px){
+ #game.touch[data-mode=city] #city-navigation[data-navigation=active] #city-district{display:none}
+ #game.touch[data-mode=city] #city-navigation[data-navigation=active] .city-nav-copy{line-height:1.10}
+}
