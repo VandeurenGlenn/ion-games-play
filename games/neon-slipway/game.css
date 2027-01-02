@@ -376,3 +376,11 @@
  #game.touch>header .wordmark{display:none}
  #game.touch>header #garage{max-width:80px;padding-inline:5px}
 }
+#city-route-destinations [data-fuel-toggle]{min-height:44px;background:#224250;color:#ffd38c;font-weight:800;border-color:#a7804f}
+#city-route-destinations [data-fuel-station]{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;gap:3px;min-height:44px;max-width:100%;padding:5px 8px;white-space:normal}
+#city-route-destinations [data-fuel-station] strong{font-size:.72rem;line-height:1.15}
+#city-route-destinations [data-fuel-station] small{font-size:.6rem;line-height:1.12;color:#b5d7cf}
+
+#city-route-destinations [data-motorway]{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;gap:3px;min-height:44px;max-width:100%;padding:5px 8px;white-space:normal;border-color:#a7804f}
+#city-route-destinations [data-motorway] strong{font-size:.72rem;line-height:1.15}
+#city-route-destinations [data-motorway] small{font-size:.6rem;line-height:1.12;color:#b5d7cf}
