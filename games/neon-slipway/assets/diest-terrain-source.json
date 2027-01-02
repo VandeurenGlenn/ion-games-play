@@ -1,0 +1,1685 @@
+{
+  "attribution": "Bron: Digitaal Vlaanderen",
+  "license": "Modellicentie voor gratis hergebruik v1.0",
+  "licenseUrl": "https://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0",
+  "dataset": "Digitaal Hoogtemodel Vlaanderen II, DTM raster 1m (2013–2015 LiDAR)",
+  "datasetUrl": "https://www.vlaanderen.be/datavindplaats/catalogus/digitaal-hoogtemodel-vlaanderen-ii-dtm-raster-1-m",
+  "coverage": "openlidar__LiDAR_DHMV_II_DEM_1M",
+  "service": "https://remotesensing.vlaanderen.be/services/openlidar/wcs",
+  "retrievedDate": "2027-01-02",
+  "canonicalMapSha256": "9e42ad016d28902a65fae12dbc930d4cd148014849b7b38505bb68e0d3b98dde",
+  "projection": {
+    "originLat": 50.98375,
+    "originLon": 5.051,
+    "metresPerLat": 111195.08,
+    "metresPerLon": 70001.83703597091
+  },
+  "sourceProjection": "EPSG:31370 via pyproj 3.8.0",
+  "grid": {
+    "eastMin": -3840,
+    "northMin": -11320,
+    "step": 20,
+    "columns": 659,
+    "rows": 997,
+    "unitsPerMetre": 10,
+    "datum": "m TAW"
+  },
+  "revision": "24108fbf7b640342442f427d736cbe18ea50916e5cf2fe9c098dc2bd7390bb05",
+  "revisionEncoding": "SHA256 of row-major signed little-endian int16 decimetres TAW",
+  "assetEncoding": "row-major delta ZigZag unsigned LEB128 varints, initial previous=0",
+  "packedSha256": "003e2d446b87a0745bfb40c38251fa63cab31760b2967989ba860a4f79a3850f",
+  "packedBytes": 657956,
+  "rawBytes": 1314046,
+  "stats": {
+    "latticeValues": 657023,
+    "minimumMetres": 17.0,
+    "maximumMetres": 81.7,
+    "missingHaloSamples": 0,
+    "overlapComparisons": 79677,
+    "overlapMeanAbsoluteDifferenceMetres": 0.1012,
+    "overlapMaxAbsoluteDifferenceMetres": 4.5621
+  },
+  "transformPolicy": "Actual TIFF affine pixel centres; bilinear source interpolation; shared 20m game-space lattice; weighted overlapping valid official samples across tile seams; round to signed int16 dm. Missing core or any uncovered vertex fails; no fabricated fill.",
+  "tiles": [
+    {
+      "id": "0000-0000",
+      "coreIndices": [
+        0,
+        0,
+        140,
+        140
+      ],
+      "sampleIndices": [
+        0,
+        0,
+        144,
+        144
+      ],
+      "lambertRequestedBbox": [
+        194026,
+        174707,
+        197147,
+        177814
+      ],
+      "requestedPixels": [
+        313,
+        311
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28194026%2C197147%29&subset=y%28174707%2C177814%29&scaleSize=i%28313%29%2Cj%28311%29",
+      "cacheFile": "0000-0000.tif",
+      "sourceSha256": "0ff383d74bd20871aa7f0bbc938826abd80cba7c631a190f294d4269ee0bcacc",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 313,
+        "height": 311,
+        "pixelWidth": 9.967728276809185,
+        "pixelHeight": 9.980707395498392,
+        "originX": 194018.2666148465,
+        "originY": 177808.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0000",
+      "coreIndices": [
+        140,
+        0,
+        280,
+        140
+      ],
+      "sampleIndices": [
+        136,
+        0,
+        284,
+        144
+      ],
+      "lambertRequestedBbox": [
+        196759,
+        174731,
+        199961,
+        177840
+      ],
+      "requestedPixels": [
+        321,
+        311
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196759%2C199961%29&subset=y%28174731%2C177840%29&scaleSize=i%28321%29%2Cj%28311%29",
+      "cacheFile": "0140-0000.tif",
+      "sourceSha256": "7cb5ec56ec91e1a0d5033c3d6deff9b5e4c7426c875373b693b0defb99f2eee4",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 321,
+        "height": 311,
+        "pixelWidth": 9.968524484835129,
+        "pixelHeight": 9.980707395498392,
+        "originX": 196754.1780023319,
+        "originY": 177840.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0000",
+      "coreIndices": [
+        280,
+        0,
+        420,
+        140
+      ],
+      "sampleIndices": [
+        276,
+        0,
+        424,
+        144
+      ],
+      "lambertRequestedBbox": [
+        199572,
+        174757,
+        202776,
+        177868
+      ],
+      "requestedPixels": [
+        321,
+        312
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199572%2C202776%29&subset=y%28174757%2C177868%29&scaleSize=i%28321%29%2Cj%28312%29",
+      "cacheFile": "0280-0000.tif",
+      "sourceSha256": "d14f8759de0dffc6a0a726edbaa261a381a28760a28cca4b2dce96387d581187",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 321,
+        "height": 312,
+        "pixelWidth": 9.968524484835129,
+        "pixelHeight": 9.948717948717949,
+        "originX": 199570.0867988081,
+        "originY": 177872.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0000",
+      "coreIndices": [
+        420,
+        0,
+        560,
+        140
+      ],
+      "sampleIndices": [
+        416,
+        0,
+        564,
+        144
+      ],
+      "lambertRequestedBbox": [
+        202385,
+        174784,
+        205591,
+        177897
+      ],
+      "requestedPixels": [
+        321,
+        312
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202385%2C205591%29&subset=y%28174784%2C177897%29&scaleSize=i%28321%29%2Cj%28312%29",
+      "cacheFile": "0420-0000.tif",
+      "sourceSha256": "53b4b46a82bf332bd943448bff1fe0ec9af28e60283487abdc6170136b1b4bcb",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 321,
+        "height": 312,
+        "pixelWidth": 9.968524484835129,
+        "pixelHeight": 10.0,
+        "originX": 202385.99559528433,
+        "originY": 177904.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0000",
+      "coreIndices": [
+        560,
+        0,
+        658,
+        140
+      ],
+      "sampleIndices": [
+        556,
+        0,
+        658,
+        144
+      ],
+      "lambertRequestedBbox": [
+        205198,
+        174813,
+        207481,
+        177918
+      ],
+      "requestedPixels": [
+        229,
+        311
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205198%2C207481%29&subset=y%28174813%2C177918%29&scaleSize=i%28229%29%2Cj%28311%29",
+      "cacheFile": "0560-0000.tif",
+      "sourceSha256": "db3f4784101482a439dedeb1766191368e0c682dafb014a46f94403cb4b47444",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 229,
+        "height": 311,
+        "pixelWidth": 9.9210760495143,
+        "pixelHeight": 9.980707395498392,
+        "originX": 205201.90439176062,
+        "originY": 177920.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0140",
+      "coreIndices": [
+        0,
+        140,
+        140,
+        280
+      ],
+      "sampleIndices": [
+        0,
+        136,
+        144,
+        284
+      ],
+      "lambertRequestedBbox": [
+        194002,
+        177428,
+        197122,
+        180615
+      ],
+      "requestedPixels": [
+        312,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28194002%2C197122%29&subset=y%28177428%2C180615%29&scaleSize=i%28312%29%2Cj%28319%29",
+      "cacheFile": "0000-0140.tif",
+      "sourceSha256": "b8796e7605fcb4cc67f64d137041378258ae0b1c5654209b77e1af9c1d3156aa",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 312,
+        "height": 319,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.981191222570533,
+        "originX": 194002.2671330483,
+        "originY": 180608.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0140",
+      "coreIndices": [
+        140,
+        140,
+        280,
+        280
+      ],
+      "sampleIndices": [
+        136,
+        136,
+        284,
+        284
+      ],
+      "lambertRequestedBbox": [
+        196734,
+        177452,
+        199935,
+        180642
+      ],
+      "requestedPixels": [
+        321,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196734%2C199935%29&subset=y%28177452%2C180642%29&scaleSize=i%28321%29%2Cj%28319%29",
+      "cacheFile": "0140-0140.tif",
+      "sourceSha256": "b2f31adfec0c096fedcf97072f4cbd9219eeb69e5fea2bb6376bacfe12384322",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 321,
+        "height": 319,
+        "pixelWidth": 9.968524484835129,
+        "pixelHeight": 9.981191222570533,
+        "originX": 196738.17852053372,
+        "originY": 180640.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0140",
+      "coreIndices": [
+        280,
+        140,
+        420,
+        280
+      ],
+      "sampleIndices": [
+        276,
+        136,
+        424,
+        284
+      ],
+      "lambertRequestedBbox": [
+        199545,
+        177478,
+        202749,
+        180669
+      ],
+      "requestedPixels": [
+        321,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199545%2C202749%29&subset=y%28177478%2C180669%29&scaleSize=i%28321%29%2Cj%28320%29",
+      "cacheFile": "0280-0140.tif",
+      "sourceSha256": "d6a5cb5a79cffcd4b50e2ad9f6f71227114acab7fcf5068dcdef6d43148750d8",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 321,
+        "height": 320,
+        "pixelWidth": 10.018367107259307,
+        "pixelHeight": 10.0,
+        "originX": 199538.08783521183,
+        "originY": 180672.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0140",
+      "coreIndices": [
+        420,
+        140,
+        560,
+        280
+      ],
+      "sampleIndices": [
+        416,
+        136,
+        564,
+        284
+      ],
+      "lambertRequestedBbox": [
+        202357,
+        177505,
+        205562,
+        180698
+      ],
+      "requestedPixels": [
+        321,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202357%2C205562%29&subset=y%28177505%2C180698%29&scaleSize=i%28321%29%2Cj%28320%29",
+      "cacheFile": "0420-0140.tif",
+      "sourceSha256": "74b4a284ff533cdb82207d5571c2cc1c5b22865aa030eed2d20ff41b290292c1",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 321,
+        "height": 320,
+        "pixelWidth": 10.018367107259307,
+        "pixelHeight": 10.0,
+        "originX": 202353.99663168803,
+        "originY": 180704.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0140",
+      "coreIndices": [
+        560,
+        140,
+        658,
+        280
+      ],
+      "sampleIndices": [
+        556,
+        136,
+        658,
+        284
+      ],
+      "lambertRequestedBbox": [
+        205169,
+        177534,
+        207451,
+        180719
+      ],
+      "requestedPixels": [
+        229,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205169%2C207451%29&subset=y%28177534%2C180719%29&scaleSize=i%28229%29%2Cj%28319%29",
+      "cacheFile": "0560-0140.tif",
+      "sourceSha256": "4b98a813d3075fcc679f1710c62284d97de98db97e22518d60133eccb32ad4be",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 229,
+        "height": 319,
+        "pixelWidth": 9.990942782257358,
+        "pixelHeight": 9.981191222570533,
+        "originX": 205169.9054281643,
+        "originY": 180720.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0280",
+      "coreIndices": [
+        0,
+        280,
+        140,
+        420
+      ],
+      "sampleIndices": [
+        0,
+        276,
+        144,
+        424
+      ],
+      "lambertRequestedBbox": [
+        193979,
+        180229,
+        197097,
+        183417
+      ],
+      "requestedPixels": [
+        312,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28193979%2C197097%29&subset=y%28180229%2C183417%29&scaleSize=i%28312%29%2Cj%28319%29",
+      "cacheFile": "0000-0280.tif",
+      "sourceSha256": "1aa81dcb40252c52ea2c8542737f9dfafdfeaac87d3c43c9d55ae259ec50b354",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 312,
+        "height": 319,
+        "pixelWidth": 9.948395733471521,
+        "pixelHeight": 9.981191222570533,
+        "originX": 193986.26765125018,
+        "originY": 183424.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0280",
+      "coreIndices": [
+        140,
+        280,
+        280,
+        420
+      ],
+      "sampleIndices": [
+        136,
+        276,
+        284,
+        424
+      ],
+      "lambertRequestedBbox": [
+        196709,
+        180253,
+        199909,
+        183443
+      ],
+      "requestedPixels": [
+        320,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196709%2C199909%29&subset=y%28180253%2C183443%29&scaleSize=i%28320%29%2Cj%28319%29",
+      "cacheFile": "0140-0280.tif",
+      "sourceSha256": "526bd6ed5a2068f77e61c68f63fbd0b8aef0763965a4477c9918a17cc84c7d04",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 319,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.981191222570533,
+        "originX": 196706.17955693742,
+        "originY": 183440.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0280",
+      "coreIndices": [
+        280,
+        280,
+        420,
+        420
+      ],
+      "sampleIndices": [
+        276,
+        276,
+        424,
+        424
+      ],
+      "lambertRequestedBbox": [
+        199519,
+        180279,
+        202720,
+        183470
+      ],
+      "requestedPixels": [
+        321,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199519%2C202720%29&subset=y%28180279%2C183470%29&scaleSize=i%28321%29%2Cj%28320%29",
+      "cacheFile": "0280-0280.tif",
+      "sourceSha256": "992e043f8f9132ed3e3681dcf54729c0f713cc7ce035b9265988f9ae11ebf107",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 321,
+        "height": 320,
+        "pixelWidth": 9.968524484835129,
+        "pixelHeight": 9.95,
+        "originX": 199522.08835341365,
+        "originY": 183472.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0280",
+      "coreIndices": [
+        420,
+        280,
+        560,
+        420
+      ],
+      "sampleIndices": [
+        416,
+        276,
+        564,
+        424
+      ],
+      "lambertRequestedBbox": [
+        202329,
+        180306,
+        205532,
+        183499
+      ],
+      "requestedPixels": [
+        321,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202329%2C205532%29&subset=y%28180306%2C183499%29&scaleSize=i%28321%29%2Cj%28320%29",
+      "cacheFile": "0420-0280.tif",
+      "sourceSha256": "95cdca40a63c534aca1496512d72e75e52e913bbfce79eb672ed05f6a56fb9a1",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 321,
+        "height": 320,
+        "pixelWidth": 10.018367107259307,
+        "pixelHeight": 10.0,
+        "originX": 202321.99766809173,
+        "originY": 183504.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0280",
+      "coreIndices": [
+        560,
+        280,
+        658,
+        420
+      ],
+      "sampleIndices": [
+        556,
+        276,
+        658,
+        424
+      ],
+      "lambertRequestedBbox": [
+        205139,
+        180335,
+        207420,
+        183520
+      ],
+      "requestedPixels": [
+        229,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205139%2C207420%29&subset=y%28180335%2C183520%29&scaleSize=i%28229%29%2Cj%28319%29",
+      "cacheFile": "0560-0280.tif",
+      "sourceSha256": "e7bde3aa9e84baa696ba56d720631123c73ec19314f35fda46cc99002234c7f2",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 229,
+        "height": 319,
+        "pixelWidth": 9.990942782257358,
+        "pixelHeight": 9.981191222570533,
+        "originX": 205137.90646456796,
+        "originY": 183520.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0420",
+      "coreIndices": [
+        0,
+        420,
+        140,
+        560
+      ],
+      "sampleIndices": [
+        0,
+        416,
+        144,
+        564
+      ],
+      "lambertRequestedBbox": [
+        193955,
+        183030,
+        197072,
+        186218
+      ],
+      "requestedPixels": [
+        312,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28193955%2C197072%29&subset=y%28183030%2C186218%29&scaleSize=i%28312%29%2Cj%28319%29",
+      "cacheFile": "0000-0420.tif",
+      "sourceSha256": "524e51afac57980c7b46f077739f591efd70152fcfbbb8f191f02e40aef58a37",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 312,
+        "height": 319,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 10.031347962382446,
+        "originX": 193954.26868765382,
+        "originY": 186224.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0420",
+      "coreIndices": [
+        140,
+        420,
+        280,
+        560
+      ],
+      "sampleIndices": [
+        136,
+        416,
+        284,
+        564
+      ],
+      "lambertRequestedBbox": [
+        196683,
+        183054,
+        199882,
+        186244
+      ],
+      "requestedPixels": [
+        320,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196683%2C199882%29&subset=y%28183054%2C186244%29&scaleSize=i%28320%29%2Cj%28319%29",
+      "cacheFile": "0140-0420.tif",
+      "sourceSha256": "691510c0975465fc61522cc23b0bd0ac916d7537f3fbfdde917b8ce1815906b6",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 320,
+        "height": 319,
+        "pixelWidth": 9.949677743230987,
+        "pixelHeight": 9.981191222570533,
+        "originX": 196690.18007513921,
+        "originY": 186240.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0420",
+      "coreIndices": [
+        280,
+        420,
+        420,
+        560
+      ],
+      "sampleIndices": [
+        276,
+        416,
+        424,
+        564
+      ],
+      "lambertRequestedBbox": [
+        199492,
+        183080,
+        202692,
+        186271
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199492%2C202692%29&subset=y%28183080%2C186271%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0280-0420.tif",
+      "sourceSha256": "f557fef866dd26d45505e193c1f4adb7ae72dd6e0ee68cdeb34f32a81c715680",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.95,
+        "originX": 199490.08938981732,
+        "originY": 186272.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0420",
+      "coreIndices": [
+        420,
+        420,
+        560,
+        560
+      ],
+      "sampleIndices": [
+        416,
+        416,
+        564,
+        564
+      ],
+      "lambertRequestedBbox": [
+        202301,
+        183108,
+        205502,
+        186300
+      ],
+      "requestedPixels": [
+        321,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202301%2C205502%29&subset=y%28183108%2C186300%29&scaleSize=i%28321%29%2Cj%28320%29",
+      "cacheFile": "0420-0420.tif",
+      "sourceSha256": "177542ca2e581ba7f7d993a9d086e880679cb7efbc0746267e1aac57657fbfdd",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 321,
+        "height": 320,
+        "pixelWidth": 9.968524484835129,
+        "pixelHeight": 10.0,
+        "originX": 202305.99818629355,
+        "originY": 186304.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0420",
+      "coreIndices": [
+        560,
+        420,
+        658,
+        560
+      ],
+      "sampleIndices": [
+        556,
+        416,
+        658,
+        564
+      ],
+      "lambertRequestedBbox": [
+        205109,
+        183137,
+        207389,
+        186321
+      ],
+      "requestedPixels": [
+        228,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205109%2C207389%29&subset=y%28183137%2C186321%29&scaleSize=i%28228%29%2Cj%28319%29",
+      "cacheFile": "0560-0420.tif",
+      "sourceSha256": "a841fc12d98d84a90457072cfc4bee7e424d84e268384a48fcc476b5d189a898",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 228,
+        "height": 319,
+        "pixelWidth": 10.034762706740944,
+        "pixelHeight": 9.981191222570533,
+        "originX": 205105.90750097163,
+        "originY": 186320.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0560",
+      "coreIndices": [
+        0,
+        560,
+        140,
+        700
+      ],
+      "sampleIndices": [
+        0,
+        556,
+        144,
+        704
+      ],
+      "lambertRequestedBbox": [
+        193931,
+        185831,
+        197046,
+        189019
+      ],
+      "requestedPixels": [
+        312,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28193931%2C197046%29&subset=y%28185831%2C189019%29&scaleSize=i%28312%29%2Cj%28319%29",
+      "cacheFile": "0000-0560.tif",
+      "sourceSha256": "5f81286d24dffb4b61ba4d94d9dd36a644854ecf8d36f7600f401a36faa1dc3c",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 312,
+        "height": 319,
+        "pixelWidth": 9.948395733471521,
+        "pixelHeight": 9.981191222570533,
+        "originX": 193938.2692058557,
+        "originY": 189024.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0560",
+      "coreIndices": [
+        140,
+        560,
+        280,
+        700
+      ],
+      "sampleIndices": [
+        136,
+        556,
+        284,
+        704
+      ],
+      "lambertRequestedBbox": [
+        196658,
+        185855,
+        199855,
+        189045
+      ],
+      "requestedPixels": [
+        320,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196658%2C199855%29&subset=y%28185855%2C189045%29&scaleSize=i%28320%29%2Cj%28319%29",
+      "cacheFile": "0140-0560.tif",
+      "sourceSha256": "551fa0da615289f8defa771a32d8c67eb032e6c94eaf1afd969bacbd9da9961d",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 319,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.981191222570533,
+        "originX": 196658.18111154297,
+        "originY": 189040.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0560",
+      "coreIndices": [
+        280,
+        560,
+        420,
+        700
+      ],
+      "sampleIndices": [
+        276,
+        556,
+        424,
+        704
+      ],
+      "lambertRequestedBbox": [
+        199465,
+        185881,
+        202664,
+        189072
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199465%2C202664%29&subset=y%28185881%2C189072%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0280-0560.tif",
+      "sourceSha256": "6ceb5801468bdb7c0a67c8551d57450723aa2a2d363eb646a90bb3a55e1829d1",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.95,
+        "originX": 199458.09042622102,
+        "originY": 189072.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0560",
+      "coreIndices": [
+        420,
+        560,
+        560,
+        700
+      ],
+      "sampleIndices": [
+        416,
+        556,
+        564,
+        704
+      ],
+      "lambertRequestedBbox": [
+        202272,
+        185909,
+        205472,
+        189102
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202272%2C205472%29&subset=y%28185909%2C189102%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0420-0560.tif",
+      "sourceSha256": "927b45286059f4f85412c4e55ee5643a1030c4f26b7cbcafd971a879625633e3",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 10.0,
+        "originX": 202273.99922269722,
+        "originY": 189104.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0560",
+      "coreIndices": [
+        560,
+        560,
+        658,
+        700
+      ],
+      "sampleIndices": [
+        556,
+        556,
+        658,
+        704
+      ],
+      "lambertRequestedBbox": [
+        205080,
+        185938,
+        207358,
+        189122
+      ],
+      "requestedPixels": [
+        228,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205080%2C207358%29&subset=y%28185938%2C189122%29&scaleSize=i%28228%29%2Cj%28319%29",
+      "cacheFile": "0560-0560.tif",
+      "sourceSha256": "5daf71671a91543adc1546dcaa0ca53d331809d0c106671f221617ad1f3d0e91",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 228,
+        "height": 319,
+        "pixelWidth": 9.964589540959537,
+        "pixelHeight": 9.981191222570533,
+        "originX": 205073.9085373753,
+        "originY": 189120.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0700",
+      "coreIndices": [
+        0,
+        700,
+        140,
+        840
+      ],
+      "sampleIndices": [
+        0,
+        696,
+        144,
+        844
+      ],
+      "lambertRequestedBbox": [
+        193908,
+        188633,
+        197021,
+        191820
+      ],
+      "requestedPixels": [
+        312,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28193908%2C197021%29&subset=y%28188633%2C191820%29&scaleSize=i%28312%29%2Cj%28319%29",
+      "cacheFile": "0000-0700.tif",
+      "sourceSha256": "9e498aa8b24ec409e78f139fc6211b4d9f00e9aa83a1d0b4a955973a972e35de",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 312,
+        "height": 319,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.981191222570533,
+        "originX": 193906.27024225934,
+        "originY": 191824.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0700",
+      "coreIndices": [
+        140,
+        700,
+        280,
+        840
+      ],
+      "sampleIndices": [
+        136,
+        696,
+        284,
+        844
+      ],
+      "lambertRequestedBbox": [
+        196633,
+        188656,
+        199828,
+        191846
+      ],
+      "requestedPixels": [
+        320,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196633%2C199828%29&subset=y%28188656%2C191846%29&scaleSize=i%28320%29%2Cj%28319%29",
+      "cacheFile": "0140-0700.tif",
+      "sourceSha256": "ad84e71a12bfae9a77274c69ea004d14b9c174383315964afa63950441698177",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 319,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.981191222570533,
+        "originX": 196626.18214794662,
+        "originY": 191840.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0700",
+      "coreIndices": [
+        280,
+        700,
+        420,
+        840
+      ],
+      "sampleIndices": [
+        276,
+        696,
+        424,
+        844
+      ],
+      "lambertRequestedBbox": [
+        199439,
+        188682,
+        202635,
+        191874
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199439%2C202635%29&subset=y%28188682%2C191874%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0280-0700.tif",
+      "sourceSha256": "ba2fd83127e12a0602bdc8177d93a6b91df4730375e99f1dbed4fa738165ce71",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.95,
+        "originX": 199442.09094442282,
+        "originY": 191872.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0700",
+      "coreIndices": [
+        420,
+        700,
+        560,
+        840
+      ],
+      "sampleIndices": [
+        416,
+        696,
+        564,
+        844
+      ],
+      "lambertRequestedBbox": [
+        202244,
+        188710,
+        205443,
+        191903
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202244%2C205443%29&subset=y%28188710%2C191903%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0420-0700.tif",
+      "sourceSha256": "d4427577f0c451d08e69884612d8225816e535174ac530ab0aa481dedb5d4ceb",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 10.0,
+        "originX": 202242.0002591009,
+        "originY": 191904.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0700",
+      "coreIndices": [
+        560,
+        700,
+        658,
+        840
+      ],
+      "sampleIndices": [
+        556,
+        696,
+        658,
+        844
+      ],
+      "lambertRequestedBbox": [
+        205050,
+        188739,
+        207328,
+        191923
+      ],
+      "requestedPixels": [
+        228,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205050%2C207328%29&subset=y%28188739%2C191923%29&scaleSize=i%28228%29%2Cj%28319%29",
+      "cacheFile": "0560-0700.tif",
+      "sourceSha256": "59145362e6861316993860977124297ba6ac41945041526959b0553a17dae685",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 228,
+        "height": 319,
+        "pixelWidth": 9.964589540959537,
+        "pixelHeight": 9.981191222570533,
+        "originX": 205057.90905557713,
+        "originY": 191920.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0840",
+      "coreIndices": [
+        0,
+        840,
+        140,
+        980
+      ],
+      "sampleIndices": [
+        0,
+        836,
+        144,
+        984
+      ],
+      "lambertRequestedBbox": [
+        193884,
+        191434,
+        196996,
+        194621
+      ],
+      "requestedPixels": [
+        312,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28193884%2C196996%29&subset=y%28191434%2C194621%29&scaleSize=i%28312%29%2Cj%28319%29",
+      "cacheFile": "0000-0840.tif",
+      "sourceSha256": "84ad2b994d18e4c18bfc423605b7dcf8047e33ac97b761ef38246cf06c806e76",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 312,
+        "height": 319,
+        "pixelWidth": 9.948395733471521,
+        "pixelHeight": 9.981191222570533,
+        "originX": 193890.2707604612,
+        "originY": 194624.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0840",
+      "coreIndices": [
+        140,
+        840,
+        280,
+        980
+      ],
+      "sampleIndices": [
+        136,
+        836,
+        284,
+        984
+      ],
+      "lambertRequestedBbox": [
+        196608,
+        191458,
+        199802,
+        194647
+      ],
+      "requestedPixels": [
+        320,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196608%2C199802%29&subset=y%28191458%2C194647%29&scaleSize=i%28320%29%2Cj%28319%29",
+      "cacheFile": "0140-0840.tif",
+      "sourceSha256": "8bd3e3e2d35299cc69132fc11150aae22f41d6e80fed9daaa66855e2ccb93b66",
+      "bytes": 590260,
+      "actualGrid": {
+        "width": 320,
+        "height": 319,
+        "pixelWidth": 9.949677743230987,
+        "pixelHeight": 9.981191222570533,
+        "originX": 196610.18266614847,
+        "originY": 194640.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0840",
+      "coreIndices": [
+        280,
+        840,
+        420,
+        980
+      ],
+      "sampleIndices": [
+        276,
+        836,
+        424,
+        984
+      ],
+      "lambertRequestedBbox": [
+        199412,
+        191483,
+        202607,
+        194675
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199412%2C202607%29&subset=y%28191483%2C194675%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0280-0840.tif",
+      "sourceSha256": "fbcd9979c25e1e6abe8fbf05105f199db06b589b67e346b2e550f111d17be26d",
+      "bytes": 639412,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 9.95,
+        "originX": 199410.09198082652,
+        "originY": 194672.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0840",
+      "coreIndices": [
+        420,
+        840,
+        560,
+        980
+      ],
+      "sampleIndices": [
+        416,
+        836,
+        564,
+        984
+      ],
+      "lambertRequestedBbox": [
+        202216,
+        191511,
+        205413,
+        194704
+      ],
+      "requestedPixels": [
+        320,
+        320
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202216%2C205413%29&subset=y%28191511%2C194704%29&scaleSize=i%28320%29%2Cj%28320%29",
+      "cacheFile": "0420-0840.tif",
+      "sourceSha256": "57fcea6bc0b280272c222e08f313b153b200e1b0fa59de69fb82d375505b9563",
+      "bytes": 692660,
+      "actualGrid": {
+        "width": 320,
+        "height": 320,
+        "pixelWidth": 9.99967612385024,
+        "pixelHeight": 10.0,
+        "originX": 202210.00129550463,
+        "originY": 194704.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0840",
+      "coreIndices": [
+        560,
+        840,
+        658,
+        980
+      ],
+      "sampleIndices": [
+        556,
+        836,
+        658,
+        984
+      ],
+      "lambertRequestedBbox": [
+        205020,
+        191540,
+        207297,
+        194724
+      ],
+      "requestedPixels": [
+        228,
+        319
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205020%2C207297%29&subset=y%28191540%2C194724%29&scaleSize=i%28228%29%2Cj%28319%29",
+      "cacheFile": "0560-0840.tif",
+      "sourceSha256": "c02fbfa35b52994779b5170b69c81f6691cc8d5352ceef2944efc3b09dd605f6",
+      "bytes": 442804,
+      "actualGrid": {
+        "width": 228,
+        "height": 319,
+        "pixelWidth": 9.964589540959537,
+        "pixelHeight": 9.981191222570533,
+        "originX": 205025.91009198083,
+        "originY": 194720.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0000-0980",
+      "coreIndices": [
+        0,
+        980,
+        140,
+        996
+      ],
+      "sampleIndices": [
+        0,
+        976,
+        144,
+        996
+      ],
+      "lambertRequestedBbox": [
+        193882,
+        194235,
+        196971,
+        194861
+      ],
+      "requestedPixels": [
+        309,
+        63
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28193882%2C196971%29&subset=y%28194235%2C194861%29&scaleSize=i%28309%29%2Cj%2863%29",
+      "cacheFile": "0000-0980.tif",
+      "sourceSha256": "ffddcdd26f2c3d104b0728aaa71c77daab10b62d9e05c2d85985186d57498f71",
+      "bytes": 98740,
+      "actualGrid": {
+        "width": 309,
+        "height": 63,
+        "pixelWidth": 9.99320384156943,
+        "pixelHeight": 9.904761904761905,
+        "originX": 193874.271278663,
+        "originY": 194864.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0140-0980",
+      "coreIndices": [
+        140,
+        980,
+        280,
+        996
+      ],
+      "sampleIndices": [
+        136,
+        976,
+        284,
+        996
+      ],
+      "lambertRequestedBbox": [
+        196606,
+        194259,
+        199775,
+        194887
+      ],
+      "requestedPixels": [
+        317,
+        63
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28196606%2C199775%29&subset=y%28194259%2C194887%29&scaleSize=i%28317%29%2Cj%2863%29",
+      "cacheFile": "0140-0980.tif",
+      "sourceSha256": "6d380eb0e838b11ab2d072876ad1aac27e30930527dc46c06f7eada0cb9c814c",
+      "bytes": 98740,
+      "actualGrid": {
+        "width": 317,
+        "height": 63,
+        "pixelWidth": 9.99336717992352,
+        "pixelHeight": 9.904761904761905,
+        "originX": 196610.18266614847,
+        "originY": 194880.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0280-0980",
+      "coreIndices": [
+        280,
+        980,
+        420,
+        996
+      ],
+      "sampleIndices": [
+        276,
+        976,
+        424,
+        996
+      ],
+      "lambertRequestedBbox": [
+        199410,
+        194285,
+        202579,
+        194915
+      ],
+      "requestedPixels": [
+        317,
+        63
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28199410%2C202579%29&subset=y%28194285%2C194915%29&scaleSize=i%28317%29%2Cj%2863%29",
+      "cacheFile": "0280-0980.tif",
+      "sourceSha256": "4f640bc538c7986948714cd19600ad4b02ce752b8bab90c23d356e0b85cbd58b",
+      "bytes": 98740,
+      "actualGrid": {
+        "width": 317,
+        "height": 63,
+        "pixelWidth": 9.99336717992352,
+        "pixelHeight": 9.904761904761905,
+        "originX": 199410.09198082655,
+        "originY": 194912.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0420-0980",
+      "coreIndices": [
+        420,
+        980,
+        560,
+        996
+      ],
+      "sampleIndices": [
+        416,
+        976,
+        564,
+        996
+      ],
+      "lambertRequestedBbox": [
+        202214,
+        194312,
+        205383,
+        194944
+      ],
+      "requestedPixels": [
+        317,
+        64
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28202214%2C205383%29&subset=y%28194312%2C194944%29&scaleSize=i%28317%29%2Cj%2864%29",
+      "cacheFile": "0420-0980.tif",
+      "sourceSha256": "ab81e9d08c6e4e71f94ee76587c68c9a31890d8620ae63c719b65d2abf09e076",
+      "bytes": 147892,
+      "actualGrid": {
+        "width": 317,
+        "height": 64,
+        "pixelWidth": 9.99336717992352,
+        "pixelHeight": 10.0,
+        "originX": 202210.0012955046,
+        "originY": 194944.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    },
+    {
+      "id": "0560-0980",
+      "coreIndices": [
+        560,
+        980,
+        658,
+        996
+      ],
+      "sampleIndices": [
+        556,
+        976,
+        658,
+        996
+      ],
+      "lambertRequestedBbox": [
+        205018,
+        194341,
+        207266,
+        194964
+      ],
+      "requestedPixels": [
+        225,
+        63
+      ],
+      "url": "https://remotesensing.vlaanderen.be/services/openlidar/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=openlidar__LiDAR_DHMV_II_DEM_1M&format=image%2Ftiff&subset=x%28205018%2C207266%29&subset=y%28194341%2C194964%29&scaleSize=i%28225%29%2Cj%2863%29",
+      "cacheFile": "0560-0980.tif",
+      "sourceSha256": "b4c8d84249557fdc7abb736d652d84b4dc1dd5e43a918f9762fe930af1938532",
+      "bytes": 74164,
+      "actualGrid": {
+        "width": 225,
+        "height": 63,
+        "pixelWidth": 9.95523311885535,
+        "pixelHeight": 9.904761904761905,
+        "originX": 205025.91009198083,
+        "originY": 194960.0,
+        "nodata": -9999.0,
+        "crs": "EPSG:31370",
+        "pixelConvention": "PixelIsArea (centre sample +0.5 indices)"
+      },
+      "missingHaloSamples": 0
+    }
+  ]
+}

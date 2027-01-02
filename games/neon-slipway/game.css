@@ -441,3 +441,40 @@
 .city-contract-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .city-contract-actions>button{min-height:44px;min-width:0;font-size:.81rem;padding:8px}
 .city-objective-card .city-objective-pickup{font-size:.76rem;color:#b5dce1}
+
+/* Rival League is an independent, complete roadmap, not a replacement for career. */
+.rival-menu-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+#rival-league-open{min-height:44px;font-size:.73rem;line-height:1.15;padding:5px;border-color:#ad8cdb;background:linear-gradient(125deg,#2c2549,#172b3b);color:#e6d3ff}
+#rival-league-dialog{width:min(670px,calc(100vw - 18px));max-width:100%;max-height:min(90dvh,780px);padding:0;border:1px solid #8e75be;border-radius:12px;background:#102234;color:#e8f7f5;box-shadow:0 12px 50px #010811cc;overflow:hidden}
+#rival-league-dialog[open]{display:flex;flex-direction:column}
+#rival-league-dialog::backdrop{background:#061020d9}
+#rival-league-dialog header,#rival-league-dialog footer{flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;background:#252439;border-bottom:1px solid #675b86}
+#rival-league-dialog footer{border-top:1px solid #675b86;border-bottom:0}
+#rival-league-dialog h2,#rival-league-dialog h3,#rival-league-dialog p{margin:0}
+#rival-league-title{font-size:1.4rem;color:#f5eaff}
+#rival-league-summary,#rival-league-footer{font-size:.77rem;line-height:1.3;color:#d4cde5}
+#rival-league-close{min-width:44px;min-height:44px;font-size:1.25rem}
+#rival-league-start{min-height:44px;min-width:145px;padding:8px 13px;white-space:normal}
+#rival-league-content{min-height:0;overflow:auto;overscroll-behavior:contain;padding:12px;scrollbar-color:#8269b3 #102234}
+#rival-league-current{display:grid;gap:6px;border:1px solid #76e8d1;background:linear-gradient(110deg,#173e42,#242539);border-radius:8px;padding:10px;margin-bottom:12px}
+#rival-league-current[data-boss=true]{border-color:var(--rival-accent,#dab5fa);background:linear-gradient(115deg,#3b2547,#172b3d)}
+#rival-league-current>small{font-size:.68rem;font-weight:800;letter-spacing:.07em;color:#e2c6ff}
+#rival-league-current>strong{font-size:1.12rem;color:#f9f0ff}
+#rival-league-current p{font-size:.8rem;color:#dfedf2;line-height:1.35}
+#rival-league-current progress{width:100%;height:8px;accent-color:#79e7d2}
+#rival-league-roadmap section{margin-bottom:10px}
+#rival-league-roadmap h3{margin:7px 0;color:#d8b7ff;font-size:.9rem}
+#rival-league-roadmap ol{margin:0;padding:0;list-style:none;display:grid;gap:5px}
+.rival-stage-row{display:grid;gap:3px;padding:8px 9px;border:1px solid #3b4d63;border-radius:8px;background:#162c40}
+.rival-stage-row[data-rival-status=current]{border-color:#69e6cb;background:#183c42}
+.rival-stage-row[data-rival-status=complete]{border-color:#4b8679;background:#152f35}
+.rival-stage-row[data-boss=true]{border-left:4px solid var(--rival-accent,#bca0e5)}
+.rival-stage-head{display:flex;justify-content:space-between;align-items:flex-start;gap:7px}
+.rival-stage-head b{font-size:.84rem;min-width:0;color:#f1f0fa}
+.rival-stage-badge{font-size:.65rem;white-space:nowrap;color:#c0bbd8;border:1px solid #65728a;border-radius:5px;padding:3px 6px;font-weight:800}
+.rival-stage-row[data-rival-status=current] .rival-stage-badge{color:#a7fce7;border-color:#68cbb8}
+.rival-stage-row p{font-size:.77rem;line-height:1.25;color:#d4dfe8}
+.rival-stage-row small{font-size:.67rem;color:#e5c7ff}
+#mission-live[data-rival=true]{border-color:#bd9ce9;background:#201e36e9}
+#mission-live[data-rival=true] small{color:#e2c6ff}
+@media(max-height:500px) and (orientation:landscape){#start-card .rival-menu-row{grid-column:1/-1}#rival-league-dialog{max-height:93dvh}#rival-league-dialog header,#rival-league-dialog footer{padding:5px 10px}#rival-league-content{padding:7px 9px}#rival-league-summary,#rival-league-footer{font-size:.69rem}#rival-league-title{font-size:1.15rem}#rival-league-current{padding:8px;gap:4px;margin-bottom:8px}#rival-league-current p{font-size:.75rem}#rival-league-start{min-width:120px;font-size:.76rem}}
