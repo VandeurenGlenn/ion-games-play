@@ -283,3 +283,6 @@
  #garage-panel .garage-car-art{height:46px}
  #garage-panel #garage-compare{min-height:34px;padding:4px 6px;font-size:.63rem}
 }
+#city-route-destinations [data-poi]{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;gap:3px;min-height:44px;max-width:100%;padding:5px 8px;white-space:normal}
+#city-route-destinations [data-poi] strong{font-size:.72rem;line-height:1.15}
+#city-route-destinations [data-poi] small{font-size:.6rem;line-height:1.12;color:#b5d7cf}
