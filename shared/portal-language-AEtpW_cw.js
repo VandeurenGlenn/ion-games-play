@@ -1,0 +1,1 @@
+import{r as n,w as s}from"./storage-B0yEY-Ae.js";const a="ion-games:portal-language:v1";let l=null;const e=()=>l??("nl"===n(a)?"nl":"en");function t(n){if("en"!==n&&"nl"!==n)return null;const e=s(a,n);return l=e?null:n,{language:n,persisted:e}}const o=(n,s,a=e())=>"nl"===a?s:n,r=(n,s=e())=>n?s:"en";export{r as a,e as g,o as p,t as s};
