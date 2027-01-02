@@ -362,3 +362,17 @@
  #game.touch[data-mode=race] #stage:has(#mission-live:not([hidden])) #cue{--cue-right:calc(min(37%,250px) + 12px)}
  #game.touch #cue:not(:empty){padding:3px 6px;border-radius:8px}
 }
+
+/* Portrait is menu-only on touch devices. Keep the menu utilities and Pause
+ * within the screen while hiding the driving-only camera shortcut. */
+@media(max-width:440px) and (orientation:portrait){
+ #game.touch>header{gap:3px}
+ #game.touch>header .wordmark i,#game.touch>header #camera-view{display:none}
+ #game.touch>header .spacer{min-width:0}
+ #game.touch>header #garage{min-width:0;max-width:96px;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:360px) and (orientation:portrait){
+ #game.touch>header{gap:2px}
+ #game.touch>header .wordmark{display:none}
+ #game.touch>header #garage{max-width:80px;padding-inline:5px}
+}
